@@ -1,7 +1,8 @@
 ---
 title: "User-driven Microsoft Entra hybrid join: Install the Intune Connector for Active Directory"
-description: How to - Windows Autopilot user-driven Microsoft Entra hybrid join - Step 2 of 10 - Install the Intune Connector for Active Directory.
-ms.date: '2026-10-23T00:00:00Z'
+description: 'In this tutorial series, learn how to implement Windows Autopilot user-driven Microsoft Entra hybrid join: Install
+  the Intune Connector for Active Directory.'
+ms.date: '2026-11-17T00:00:00Z'
 ms.topic: tutorial
 appliesto:
   - ✅ <a href="https://learn.microsoft.com/windows/release-health/supported-versions-windows-client" target="_blank">Windows 11</a>

@@ -1,8 +1,7 @@
 ---
 title: "Get recovery key for Windows"
 description: Get a BitLocker recovery key for your work or school device from the Company portal website or apps.
-ms.date: "2024-11-08T00:00:00Z"
-ms.reviewer: ''
+ms.date: '2026-11-18T00:00:00Z'
 author: aanavath
 cmProducts:
 - https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
@@ -31,20 +30,22 @@ Access the BitLocker recovery key for a work or school device on the Intune Comp
 - Supported devices
 - Supported version of Company Portal app
 
-You can obtain the recovery key for a work or school device that's encrypted by your organization. Recovery keys aren't available for devices you personally encrypt.
+You can obtain the recovery key for a work or school device that your organization encrypted. Recovery keys aren't available for devices you personally encrypt.
 
 ## Get recovery key from Company Portal website
 
 Retrieve a personal BitLocker recovery key on the Company Portal website.
 
-![Example screenshot of the BitLocker Recovery Key page on the Intune Company Portal website. ](media/collect-recovery-key-windows/get-recovery-key-company-portal-website.png)
+[![Screenshot of the BitLocker Recovery Key page on the Intune Company Portal website.](media/collect-recovery-key-windows/get-recovery-key-company-portal-website.png)](media/collect-recovery-key-windows/get-recovery-key-company-portal-website.png#lightbox)
 
 1. On any device, sign in to the [Company Portal website](https://portal.manage.microsoft.com).
 2. Go to **Devices**.
 3. Select the PC you're locked out of.
 4. Select **Get recovery key**.
 5. Select **Show recovery key**.
-6. Your recovery key appears. Write down or copy the code, and then enter it in the BitLocker recovery screen on your computer. For security reasons, the key disappears after five minutes. To see the key again, select **Show recovery key**.
+6. Your recovery key appears. Write down or copy the code, and then enter it in the BitLocker recovery screen on your computer.
+
+   For security reasons, the key disappears after five minutes. To see the key again, select **Show recovery key**.
 
 If a key isn't found, but your device is properly encrypted, contact your IT support person for help. Check the Company Portal website for your organization's helpdesk details.
 
@@ -59,7 +60,7 @@ Retrieve a personal BitLocker recovery key in the Company Portal app. The recove
 2. Go to **Devices**, and then select your Windows device.
 3. On the device details page, select **Get recovery key**. The Company Portal website opens in Safari and shows the key.
 
-After 5 minutes of inactivity, Company Portal returns you to the device page in your web browser. You can view the key again from there.
+   After 5 minutes of inactivity, Company Portal returns you to the device page in your web browser. You can view the key again from there.
 
 ## IT pro support
 
