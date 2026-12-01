@@ -1,22 +1,23 @@
 ---
 title: "Centrally manage common admin tasks in Microsoft Intune"
-description: Centrally manage admin tasks in Microsoft Intune. Use the unified Admin tasks view to organize and act on administrative tasks from Device Offboarding, Endpoint Privilege Management, and more.
+description: Centrally manage admin tasks in Microsoft Intune. Use the unified Admin tasks view to organize and act on administrative
+  tasks from Endpoint Privilege Management, Microsoft Defender, and Multi Admin Approval.
 ms.author: acabello
-ms.date: "2026-01-26T00:00:00Z"
+ms.date: '2026-11-16T00:00:00Z'
 ms.topic: article
 ms.reviewer: davidra
 author: iceorbital
 cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
 - https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
 - https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
+- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
 moniker_range_name: ''
 ms.collection: M365-identity-device-management
 ms.service: microsoft-intune
 spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
 - https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
 - https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
+- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
 ---
 
 # Centrally manage common admin tasks in Microsoft Intune
@@ -25,7 +26,6 @@ In the Microsoft Intune admin center, the **admin tasks** node provides a centra
 
 Admin tasks supports tasks from the following Intune capabilities:
 
-- [Device Offboarding tasks](../copilot/agents/device-offboarding-agent.md) - Found in the admin center at *Agents &gt; Device Offboarding Agent*.
 - [Endpoint Privilege Management file elevation requests](../epm/manage-support-approvals.md#manage-pending-elevation-requests) – Found in the admin center at *Endpoint security &gt; Endpoint Privilege Management*.
 - [Microsoft Defender security tasks](../device-security/microsoft-defender/remediate-vulnerabilities.md#work-with-security-tasks) - Found in the admin center at *Endpoint security &gt; Security Tasks*.
 - [Multi Admin Approval requests](../fundamentals/role-based-access-control/multi-admin-approval.md#approve-requests) - Found in the admin center at *Tenant administration &gt; Multi Admin Approval*.
@@ -38,7 +38,6 @@ Access to tasks in the admin tasks node is based on your Intune role-based acces
 
 When viewing Admin tasks, you can only see and manage tasks permitted by your assigned roles within the task's original source node. For RBAC requirements and related prerequisites specific to each capability, see:
 
-- [Device Offboarding tasks](../copilot/agents/device-offboarding-agent.md#prerequisites)
 - [Endpoint Privilege Management file elevation requests](../epm/manage-support-approvals.md#rbac-permissions-for-elevation-requests)
 - [Microsoft Defender security tasks](../device-security/microsoft-defender/remediate-vulnerabilities.md#prerequisites)
 - [Multi Admin Approval requests](../fundamentals/role-based-access-control/multi-admin-approval.md#prerequisites-for-access-policies-and-approvers)
@@ -77,4 +76,3 @@ Tasks are removed from this view when they are removed from their source node.
 - [Use Endpoint Privilege Management with Microsoft Intune](../epm/overview.md)
 - [Microsoft Defender security tasks](../device-security/microsoft-defender/remediate-vulnerabilities.md)
 - [Use Multi Admin Approval in Intune](../fundamentals/role-based-access-control/multi-admin-approval.md)
-- [Device Offboarding Agent](../copilot/agents/device-offboarding-agent.md)
