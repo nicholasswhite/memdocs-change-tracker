@@ -1,7 +1,7 @@
 ---
 title: "Windows Autopilot device preparation: What's new"
 description: News and resources about the latest updates of Windows Autopilot device preparation. # RSS subscription is based on this description so don't change. If the description needs to change, update RSS URL in the Tip in the article.
-ms.date: '2026-10-29T00:00:00Z'
+ms.date: '2026-12-02T00:00:00Z'
 ms.collection: M365-modern-desktop
 ms.topic: whats-new
 appliesto:
@@ -10,17 +10,23 @@ author: madakeva
 cmProducts:
 - https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4b132a0c-342a-42eb-91ff-8159e1ed413d
 - https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/72cb4d1c-66f7-4281-99d5-e04a64d084fc
+- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
 moniker_range_name: ''
 ms.author: madakeva
 ms.service: windows-client
 ms.subservice: autopilot
 ms.suite: ems
 spProducts:
+- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
 - https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d9ebaec0-4879-449e-9781-0afdce99fe0a
 - https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f2b71146-ce8e-46a8-9965-8aa8b3aa8235
+ai-usage: ai-assisted
+ms.custom: msecd-doc-authoring-1032
 ---
 
 # Windows Autopilot device preparation: What's new
+
+Find recent feature updates for Windows Autopilot device preparation and links to guidance for planning and configuring device deployments.
 
 > [!TIP]
 >
@@ -33,6 +39,14 @@ spProducts:
 > This example includes the `&locale=en-us` variable. The `locale` variable is required, but it can be changed to another supported locale. For example, `&locale=es-es`.
 >
 > For more information on using RSS for notifications, see [How to use the docs](https://learn.microsoft.com/en-us/intune/use-docs#notifications) in the Intune documentation.
+
+## Configure unique device names for associated devices
+
+Date added: *December 2, 2026*
+
+You can configure a unique name for each associated device instead of relying on a device name template. In the Microsoft Intune admin center, go to **Enrollment** &gt; **Device association** and select a device. For **Associated device name**, enter a custom name. The device receives the name during Windows Autopilot device preparation in the out-of-box experience (OOBE).
+
+For guidance, see [Configure unique device names for associated devices](device-association/overview.md#configure-unique-device-names-for-associated-devices).
 
 ## Block on Enterprise App Management auto-update apps in Windows Autopilot device preparation policies
 
