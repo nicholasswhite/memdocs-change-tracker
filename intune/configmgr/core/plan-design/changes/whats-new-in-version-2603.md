@@ -1,7 +1,7 @@
 ---
 title: "What's new in version 2603 of Configuration Manager current branch"
 description: Get details about changes and new capabilities introduced in version 2603 of Configuration Manager current branch.
-ms.date: "2026-08-05T00:00:00Z"
+ms.date: '2026-12-02T00:00:00Z'
 ms.subservice: core-infra
 ms.topic: whats-new
 ms.collection: tier3
@@ -87,6 +87,22 @@ The Configuration Manager console In-App Feedback feature is updated to support 
 - The Software Update Health Troubleshooting Dashboard is hidden in this release due to performance issues in large environments.
 
 ## New requirements
+
+### Sysprep requires a signed-in user for Build and Capture
+
+Configuration Manager 2603 includes the Sysprep behavior change introduced in the [version 2509 update rollup (KB 36949461)](../../../hotfix/2509/36949461.md). On Windows 11 24H2 and later (build 26100 and later), Configuration Manager looks for a signed-in user session to run Sysprep instead of using the SYSTEM account.
+
+The default Configuration Manager operating system deployment (OSD) Build and Capture task sequence template was designed to run Sysprep as the SYSTEM account without requiring a signed-in user. Although this workflow worked on earlier Windows versions, Windows doesn't support running Sysprep as SYSTEM. Sysprep requires a user context with a loaded user profile. On Windows 11 24H2 and later, Sysprep can complete as SYSTEM without reporting an error, but devices deployed from the captured image can display a **Why did my PC restart?** error during Windows setup. For more information, see [Sysprep unsupported scenarios](https://learn.microsoft.com/en-us/windows-hardware/manufacture/desktop/sysprep--system-preparation--overview#unsupported-scenarios).
+
+If no suitable user session is available, the **Prepare Windows for Capture** step now fails and records the following message in smsts.log:
+
+> [!NOTE]
+>
+> Sysprep under SYSTEM token is not supported for Windows build 26100 or later.
+
+Existing unattended task sequences based on the default Build and Capture template must be changed to allow a user to sign in before capture. Use capture media started from within Windows on the signed-in reference computer (recommended), or split build and capture into separate task sequences, sign in between them, and start the capture task sequence from Software Center. Re-create existing capture media with the updated Configuration Manager version.
+
+For detailed instructions, see [Sysprep under SYSTEM token is not supported](https://techcommunity.microsoft.com/blog/configurationmanagerblog/sysprep-under-system-token-is-not-supported/4556449).
 
 ### Management point requires internet access for Microsoft Entra token validation
 
