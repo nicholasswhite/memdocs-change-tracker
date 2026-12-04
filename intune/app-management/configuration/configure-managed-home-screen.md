@@ -14,7 +14,7 @@ cmProducts:
 - https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
 moniker_range_name: ''
 ms.author: acabello
-ms.custom: msecd-doc-authoring-1023
+ms.custom: msecd-doc-authoring-1032
 ms.service: microsoft-intune
 ms.subservice: apps
 spProducts:
@@ -35,6 +35,10 @@ The Managed Home Screen app is for corporate-owned Android Enterprise dedicated 
 > Support and help documentation remain available for some Android 15 and earlier devices without GMS. For more information, see [Ending support for Android device administrator on GMS devices](https://techcommunity.microsoft.com/t5/intune-customer-success/microsoft-intune-ending-support-for-android-device-administrator/ba-p/3915443).
 
 First, ensure that your devices are supported. Intune supports the enrollment of Android Enterprise dedicated devices and fully managed devices running OS version 8.0 and above. Similarly, Managed Home Screen supports Android devices running OS version 8.0 and above.
+
+> [!IMPORTANT]
+>
+> Intune doesn't support Android desktop mode in kiosk configurations, including desktop-mode experiences used while a device is docked or connected to an external display. This limitation isn't specific to Managed Home Screen. For more information, see [Android kiosk mode settings](../../device-configuration/templates/ref-device-restrictions-android-enterprise.md#device-experience).
 
 Typically, if settings are available to you through device configuration profiles (**Devices** &gt; **Manage devices** &gt; **Configuration**), configure the settings there. Doing so saves you time, minimizes errors, and gives you a better Intune-support experience. However, some of the Managed Home Screen settings are currently only available via the **Configuration** pane in the Intune admin center. Use this document to learn how to configure the different settings either using the configuration designer or a JSON script. Additionally, use this document to learn what Managed Home Screen settings are available using [Android Enterprise device restrictions profile](../../device-configuration/templates/ref-device-restrictions-android-enterprise.md) &gt; **Corporate-owned** &gt; **Device experience**.
 
