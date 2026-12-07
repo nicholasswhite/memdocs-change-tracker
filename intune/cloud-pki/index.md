@@ -173,4 +173,4 @@ For the latest changes and additions, see [What's new in Microsoft Intune](../wh
   - Cloud PKI Root CA
   - Cloud PKI Issuing CA
   - BYOCA Issuing CA
-- A [data residency option](../privacy/data-handling/data-storage-processing.md#data-residency-option) is currently not available to customers using Cloud PKI.
+- Additional considerations apply for existing Cloud PKI customers who want to take part in the [data residency option](../privacy/data-handling/data-storage-processing.md#data-residency-option). These considerations don't apply to customers whose tenant is already in a local geography.

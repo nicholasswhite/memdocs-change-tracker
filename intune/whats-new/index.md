@@ -262,14 +262,13 @@ Applies to:
 
 - Windows
 
-#### Configure evaluation frequency for custom compliance scripts on Windows and macOS
+#### Configure evaluation frequency for custom compliance scripts on Windows
 
-Microsoft Intune now supports configurable evaluation intervals for custom compliance scripts on managed Windows and macOS devices. You can choose intervals of 15 minutes, 30 minutes, or one to eight hours to match your compliance and operational requirements. This flexibility helps you balance compliance responsiveness with device resource use.
+Microsoft Intune now supports configurable evaluation intervals for custom compliance scripts on managed Windows devices. You can choose intervals of 15 minutes, 30 minutes, or one to eight hours to match your compliance and operational requirements. This flexibility helps you balance compliance responsiveness with device resource use.
 
 Applies to:
 
 - Windows
-- macOS
 
 #### Manage Windows Server devices with Microsoft Intune (Insider preview)
 
