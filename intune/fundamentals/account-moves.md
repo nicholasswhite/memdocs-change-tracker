@@ -111,6 +111,7 @@ Some reporting data can take more time to repopulate in the destination region. 
 | All devices list and troubleshooting data | It can take up to 72 hours after downtime ends for enrolled devices to appear in the All devices list. Troubleshooting data can also take up to 72 hours to fully repopulate. |
 | Windows Autopilot for hybrid Microsoft Entra joined devices | After the maintenance window is complete, reinstall the Intune Connector for Active Directory if you use Windows Autopilot enrollment for hybrid Microsoft Entra joined devices. |
 | Windows feature updates | If a Windows feature update deployment runs during the migration window, incoming reporting and monitoring data can be lost during that time. Avoid active Windows feature update deployments during an account move. |
+| Microsoft Cloud PKI | Your CA's private key is locked inside secure hardware in the geography the certificate was created, and it's built so nobody, not even Microsoft, can take it out. To change geography, customers need to set up a new CA there and reissue certificates. Already issued certificates will remain in the original geography and continue to work. |
 
 ## Impact summary
 
