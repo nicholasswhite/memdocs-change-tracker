@@ -2,7 +2,7 @@
 title: "Authentication methods for automated device enrollment in Intune"
 description: Learn about authentication methods for Apple automated device enrollment in Intune include Company Portal and
   Setup Assistant.
-ms.date: '2026-11-02T00:00:00Z'
+ms.date: '2026-12-09T00:00:00Z'
 ms.topic: how-to
 author: beflamm
 cmProducts:
@@ -150,6 +150,14 @@ As part of this change:
 - Existing ADE enrollment profiles with user affinity that use Setup Assistant (legacy) are automatically updated to **Setup Assistant with modern authentication**.
 - The Setup Assistant (legacy) option is no longer available when creating or editing ADE enrollment profiles.
 - Devices that are already enrolled aren't affected and remain enrolled.
+
+> [!IMPORTANT]
+>
+> For new enrollments using migrated iOS/iPadOS profiles, Intune deploys Company Portal as a required app, even if **Install Company Portal** was set to **No** in the legacy profile. Devices that are already enrolled aren't affected.
+>
+> To install Company Portal without requiring users to sign in with an Apple ID, configure **Install Company Portal with VPP** to **Yes**. Otherwise, users must enter their Apple ID during Setup Assistant or when Intune attempts to install Company Portal. For more information, see [Automatically install Company Portal app](#automatically-install-company-portal-app).
+>
+> With just-in-time (JIT) registration, Company Portal isn't required for Microsoft Entra registration or compliance checks, but it's still deployed as a required app.
 
 Review your iOS/iPadOS and macOS ADE enrollment profiles in the [Microsoft Intune admin center](https://go.microsoft.com/fwlink/?linkid=2109431) and test the **Setup Assistant with modern authentication** enrollment experience in your environment. No manual profile update is required for the automatic migration.
 
