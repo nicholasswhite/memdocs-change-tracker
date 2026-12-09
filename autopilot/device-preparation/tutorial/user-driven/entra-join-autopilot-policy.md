@@ -1,7 +1,7 @@
 ---
 title: "Windows Autopilot device preparation user-driven Microsoft Entra join: Create a Windows Autopilot device preparation policy"
 description: Create a Windows Autopilot device preparation policy for a user-driven Microsoft Entra join deployment.
-ms.date: "2026-08-25T00:00:00Z"
+ms.date: '2026-12-07T00:00:00Z'
 ms.topic: tutorial
 appliesto:
   - ✅ <a href="https://learn.microsoft.com/windows/release-health/supported-versions-windows-client" target="_blank">Windows 11</a>
@@ -19,6 +19,8 @@ spProducts:
 - https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
 - https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
 - https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f2b71146-ce8e-46a8-9965-8aa8b3aa8235
+ai-usage: ai-assisted
+ms.custom: msecd-doc-authoring-1032
 ---
 
 # Windows Autopilot device preparation user-driven Microsoft Entra join: Create a Windows Autopilot device preparation policy
@@ -40,7 +42,7 @@ For an overview of the Windows Autopilot device preparation user-driven Microsof
 
 ## Create user-driven Microsoft Entra join Windows Autopilot device preparation policy
 
-The Windows Autopilot policy specifies how the device is configured during Windows Setup and what is shown during the out-of-box experience (OOBE).
+The Windows Autopilot device preparation policy specifies how the device is configured during Windows Setup and what is shown during the out-of-box experience (OOBE). For user-driven deployments, it can also enable the desktop onboarding experience in Company Portal after the user reaches the desktop.
 
 To create a user-driven Microsoft Entra join Windows Autopilot device preparation policy, follow these steps:
 
@@ -160,6 +162,23 @@ In the **Configuration settings** page:
 If multiple Windows Autopilot device preparation policies are assigned to a user, the policy with the highest priority takes precedence. On the **Home** &gt; **Enroll devices | Windows enrollment** &gt; **Device preparation policies** screen, the highest-priority policy appears at the top of the list and has the smallest number in the **Priority** column. To change a policy's priority, drag it to a different position in the list.
 
 A device preparation policy can be assigned to a device or to a user. When a device has both a device-based assignment and a user-based assignment, the **device-based assignment takes precedence**. For example, if you assign a device preparation policy directly to a device when you [pre-associate the device](entra-join-device-association.md), that policy is used instead of any policy assigned to the user who signs in during enrollment.
+
+## Desktop onboarding settings
+
+> [!IMPORTANT]
+>
+> The desktop onboarding experience in Company Portal requires app version **11.2.2099.0** or later. Configure the Windows Company Portal app to install in the **System** context, assign it as **Required** to the device group specified in this policy, and select it under **Apps** &gt; **Allowed Applications** so that it installs before the user reaches the desktop. Device association isn't required.
+
+To enable desktop onboarding for this policy, complete these steps.
+
+1. In the policy's **Configuration settings** page, expand **Desktop onboarding settings**.
+2. Set **Automatically launch the Company Portal app and display status for remaining configuration** to **Yes** to enable the desktop onboarding experience in Company Portal.
+
+   After device preparation completes and the user first signs in, Company Portal automatically opens to show required app installation progress and device compliance status. Users can begin working while the remaining setup continues.
+
+   The experience indicates that provisioning is complete when the device is compliant and all tracked required apps have reached a final installation state of **Installed** or **Failed**.
+
+The experience is also available with [automatic device preparation policies](../automatic/automatic-autopilot-policy.md). For the complete requirements, configuration steps, and user experience, see [the desktop onboarding experience in Company Portal](../../desktop-onboarding.md).
 
 ## Next step: Onboard trusted devices
 

@@ -1,7 +1,7 @@
 ---
 title: "Device actions"
 description: Discover how to use Microsoft Intune to remotely manage, wipe, lock, restart, and secure Android, iOS/iPadOS, tvOS, visionOS, macOS, Windows, and ChromeOS devices. Learn about available device actions, prerequisites, and bulk actions for IT admins.
-ms.date: "2026-09-16T00:00:00Z"
+ms.date: '2026-12-08T00:00:00Z'
 ms.topic: overview
 ai-usage: ai-assisted
 author: iceorbital
@@ -10,7 +10,7 @@ cmProducts:
 moniker_range_name: ''
 ms.author: acabello
 ms.collection: M365-identity-device-management
-ms.custom: msecd-doc-authoring-1023
+ms.custom: msecd-doc-authoring-1032
 ms.service: microsoft-intune
 ms.subservice: remote-actions
 spProducts:
@@ -259,7 +259,7 @@ Select one of the following tabs to learn more about the available bulk device a
 
 | Bulk action | Description |
 | --- | --- |
-| [Activate eSIM](update-cellular-data-plan.md#activate-esims-on-multiple-android-enterprise-devices) | Activates eSIMs on supported corporate-owned Android Enterprise devices. |
+| [Update cellular data plan](update-cellular-data-plan.md#activate-esims-on-multiple-android-enterprise-devices) | Activates eSIMs on supported corporate-owned Android Enterprise devices. |
 | [Delete](delete.md) | Removes a device from Intune management, removes any company data, and retires the device. |
 | [Rename](../inventory-and-status/rename-device.md#bulk-rename-devices) | Changes the device name in Intune. |
 | [Restart](restart.md) | Restarts a device. |

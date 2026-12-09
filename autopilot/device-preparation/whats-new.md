@@ -1,7 +1,7 @@
 ---
 title: "Windows Autopilot device preparation: What's new"
 description: News and resources about the latest updates of Windows Autopilot device preparation. # RSS subscription is based on this description so don't change. If the description needs to change, update RSS URL in the Tip in the article.
-ms.date: '2026-12-02T00:00:00Z'
+ms.date: '2026-12-08T00:00:00Z'
 ms.collection: M365-modern-desktop
 ms.topic: whats-new
 appliesto:
@@ -10,14 +10,12 @@ author: madakeva
 cmProducts:
 - https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4b132a0c-342a-42eb-91ff-8159e1ed413d
 - https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/72cb4d1c-66f7-4281-99d5-e04a64d084fc
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
 moniker_range_name: ''
 ms.author: madakeva
 ms.service: windows-client
 ms.subservice: autopilot
 ms.suite: ems
 spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
 - https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d9ebaec0-4879-449e-9781-0afdce99fe0a
 - https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f2b71146-ce8e-46a8-9965-8aa8b3aa8235
 ai-usage: ai-assisted
@@ -39,6 +37,22 @@ Find recent feature updates for Windows Autopilot device preparation and links t
 > This example includes the `&locale=en-us` variable. The `locale` variable is required, but it can be changed to another supported locale. For example, `&locale=es-es`.
 >
 > For more information on using RSS for notifications, see [How to use the docs](https://learn.microsoft.com/en-us/intune/use-docs#notifications) in the Intune documentation.
+
+## Desktop onboarding in Company Portal for Windows Autopilot device preparation
+
+Date added: *December 8, 2026*
+
+Windows Autopilot device preparation supports a desktop onboarding experience in Company Portal that lets users start working while remaining setup continues. Admins can keep only essential apps and scripts in the out-of-box experience (OOBE) and let other required apps install after users reach the desktop.
+
+When enabled, Company Portal opens automatically after the initial sign-in to show required app installation progress and device compliance status. Users can follow setup progress while they work.
+
+The experience supports both user-driven and automatic device preparation policies.
+
+For more information, see [Configure the desktop onboarding experience in Company Portal](desktop-onboarding.md).
+
+Applies to:
+
+- Windows 11
 
 ## Configure unique device names for associated devices
 

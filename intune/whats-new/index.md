@@ -1,10 +1,10 @@
 ---
 title: What's new in Microsoft Intune
 description: Find out what's new in Microsoft Intune.
-ms.date: '2026-11-30T00:00:00Z'
+ms.date: '2026-12-08T00:00:00Z'
 ms.topic: whats-new
 ai-usage: ai-assisted
-ms.custom: msecd-doc-authoring-1030
+ms.custom: msecd-doc-authoring-1032
 ms.collection: M365-identity-device-management
 author: iceorbital
 cmProducts:
@@ -951,7 +951,7 @@ Applies to:
 
 #### Activate an eSIM on a corporate-owned Android device
 
-Microsoft Intune now supports single-device eSIM activation for corporate-owned Android Enterprise devices running Android 15 and later. Turn on **Preview new device view**, select the device, then select **Activate eSIM** and enter the carrier activation code. Intune sends the request without first blocking it based on reported eSIM slot capacity and surfaces errors returned by Google. Personally owned work profile devices aren't supported.
+Microsoft Intune now supports single-device eSIM activation for corporate-owned Android Enterprise devices running Android 15 and later. Turn on **Preview new device view**, select the device, then select **Update cellular data plan** and enter the carrier activation code in GSMA SGP.22 format. Intune sends the request without first blocking it based on reported eSIM slot capacity and surfaces errors returned by Google. Personally owned work profile devices aren't supported.
 
 Applies to:
 

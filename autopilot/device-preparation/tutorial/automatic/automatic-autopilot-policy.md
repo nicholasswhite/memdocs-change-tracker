@@ -1,7 +1,7 @@
 ---
 title: "Windows Autopilot device preparation in automatic mode for Windows 365: Create a Windows Autopilot device preparation policy"
 description: How to - Windows Autopilot device preparation in automatic mode for Windows 365 - Step 4 of 6 - Create a Windows Autopilot device preparation policy.
-ms.date: '2026-11-03T00:00:00Z'
+ms.date: '2026-12-08T00:00:00Z'
 ms.topic: tutorial
 appliesto:
   - ✅ <a href="https://learn.microsoft.com/windows/release-health/supported-versions-windows-client" target="_blank">Windows 11</a>
@@ -19,6 +19,8 @@ spProducts:
 - https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
 - https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d9ebaec0-4879-449e-9781-0afdce99fe0a
 - https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f2b71146-ce8e-46a8-9965-8aa8b3aa8235
+ai-usage: ai-assisted
+ms.custom: msecd-doc-authoring-1032
 ---
 
 # Windows Autopilot device preparation in automatic mode for Windows 365: Create a Windows Autopilot device preparation policy
@@ -38,7 +40,7 @@ For an overview of the Windows Autopilot device preparation in automatic mode fo
 
 ## Create an automatic mode for Windows 365 Windows Autopilot device preparation policy
 
-The Windows Autopilot policy specifies how the device is configured during Windows Setup and what is shown during the out-of-box experience (OOBE).
+The Windows Autopilot device preparation policy specifies how the device is configured during Windows Setup and what is shown during the out-of-box experience (OOBE). Automatic policies can also enable the desktop onboarding experience in Company Portal after the user reaches the desktop.
 
 To create an automatic mode for Windows 365 Windows Autopilot device preparation policy, follow these steps:
 
@@ -56,6 +58,8 @@ To create an automatic mode for Windows 365 Windows Autopilot device preparation
    3. Once a name and description is entered, select **Next**.
 9. In the **Device group** page, select the **Search by group name..** box, and then either select or search for the device group created in [Step 3: Create an assigned device group](automatic-device-group.md). Once the correct device group is selected, select **Next**.
 10. In the **Configuration settings** page:
+
+    Before enabling desktop onboarding, make sure Company Portal is version **11.2.2099.0** or later, configured to install in the **System** context, assigned as **Required** to the policy's device group, and selected under **Apps** &gt; **Allowed Applications** so that it installs before the user reaches the desktop.
 
     1. The **Apps** section lets you select up to 25 managed applications to install during deployment. Select the essential applications that must be installed before the end user can use the device. Under the **Apps** section:
 
@@ -95,11 +99,15 @@ To create an automatic mode for Windows 365 Windows Autopilot device preparation
 
        All of the selected PowerShell scripts should display under **Allowed Scripts**.
 
-    > [!IMPORTANT]
-    >
-    > The PowerShell scripts selected in this setting should be assigned to the device security group previously specified in the **Device group** page. The PowerShell script should also be configured to run in the **System** context since the PowerShell scripts run during OOBE when no user is signed in. The PowerShell script can be set to run in the **System** context by setting the option **Run this script using the logged on credentials** to **No** in the properties of the PowerShell script.
+       > [!IMPORTANT]
+       >
+       > The PowerShell scripts selected in this setting should be assigned to the device security group previously specified in the **Device group** page. The PowerShell script should also be configured to run in the **System** context since the PowerShell scripts run during OOBE when no user is signed in. The PowerShell script can be set to run in the **System** context by setting the option **Run this script using the logged on credentials** to **No** in the properties of the PowerShell script.
+    3. Expand **Desktop onboarding settings** and set **Automatically launch the Company Portal app and display status for remaining configuration** to **Yes** to enable the desktop onboarding experience in Company Portal.
 
-    1. Once all of the desired **Apps** and **Scripts** are selected, select **Next**.
+       After the user first signs in, Company Portal automatically opens to show required app installation progress and device compliance status. It indicates that provisioning is complete when the device is compliant and all tracked required apps have reached a final installation state of **Installed** or **Failed**.
+
+       The experience is available with both automatic and [user-driven device preparation policies](../user-driven/entra-join-autopilot-policy.md). For requirements, app coverage, and completion behavior, see [the desktop onboarding experience in Company Portal](../../desktop-onboarding.md).
+    4. Once all of the desired **Apps**, **Scripts**, and **Desktop onboarding settings** are configured, select **Next**.
 11. In the **Scope tags** page, select **Next**.
 
     > [!NOTE]

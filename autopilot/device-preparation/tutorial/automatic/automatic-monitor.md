@@ -85,6 +85,7 @@ To view granular status of the Windows Autopilot device preparation in automatic
 
       - **Device name** - The name given to the device during the deployment. Selecting this item goes to the device details in Intune.
       - **Deployment status** - Displays the current status of the deployment on the device. During deployment, the status shows **In progress**. Once deployment is complete, it shows the final outcome of the deployment as either **Success** or **Failed**.
+      - **Status details** - Provides more information about the deployment status, including whether the Desktop onboarding page was displayed in Company Portal.
       - **Device ID** - The device ID of the device in Intune.
       - **Microsoft Entra device ID** - The device ID of the device in Microsoft Entra ID.
       - **Serial number** - The hardware serial number of the device.

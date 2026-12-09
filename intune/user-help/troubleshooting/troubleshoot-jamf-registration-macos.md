@@ -1,7 +1,8 @@
 ---
 title: "Resolve Company Portal device registration errors on Macs"
-description: Resolve Intune Company Portal device registration issues on Macs managed by Jamf Pro.
-ms.date: "2025-09-03T00:00:00Z"
+description: Fix Company Portal device registration errors on Macs managed by Jamf Pro. Learn how to resolve Account not onboarded
+  and Device is already enrolled issues.
+ms.date: '2026-12-01T00:00:00Z'
 ms.reviewer: beflamm
 author: iceorbital
 cmProducts:
@@ -19,20 +20,20 @@ spProducts:
 
 **Applies to macOS**
 
-This article is for employees and students setting up a Mac for work or school access using Intune Company Portal, and describes how to resolve device registration issues on Macs managed by Jamf Pro. The Intune Company Portal app flags Jamf Pro-managed devices for the following device registration issues:
+This article is for employees and students setting up a Mac for work or school access using Intune Company Portal. It describes how to resolve device registration issues on Macs managed by Jamf Pro. The Intune Company Portal app flags Jamf Pro-managed devices for the following device registration issues:
 
 - Account not onboarded.
 - Device is already enrolled.
 
 ## Account not onboarded
 
-For a device to successfully enroll and register for work, you must use Jamf Self Service to open the Intune Company Portal. If you open the Company Portal app any other way, the device enrolls and registers without its connection to Jamf, which results in the *Account not onboarded* message.
+For a device to successfully enroll and register for work, use Jamf Self Service to open the Intune Company Portal. If you open the Company Portal app any other way, the device enrolls and registers without its connection to Jamf, which results in the *Account not onboarded* message.
 
 To resolve this issue, exit Company Portal. Then open the Jamf Self Service app and select the Company Portal app that's available there to begin device registration.
 
 ## Device is already enrolled
 
-The following actions may result in multiple instances of your device showing up in the Intune Company Portal and failed enrollment:
+The following actions can result in multiple instances of your device showing up in the Intune Company Portal and failed enrollment:
 
 - The device you're using was previously enrolled, and it unenrolled from the Jamf service correctly but didn't successfully unenroll from the Microsoft Intune service.
 - Several attempts to register the device were made.

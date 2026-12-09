@@ -59,6 +59,7 @@ When new Windows devices are initially deployed, Windows Autopilot device prepar
 
 - Deliver Windows Autopilot device preparation configuration during device provisioning.
 - Automatically add devices to the device security group and receive selected applications and PowerShell scripts assigned to the group.
+- **Show remaining setup progress after desktop access** - Use the desktop onboarding experience in Company Portal to show required app installation progress and device compliance status.
 
 ## Windows Autopilot device preparation improvements
 
@@ -99,6 +100,7 @@ Windows Autopilot device preparation capabilities include:
 - Select application and PowerShell script to deliver during device setup.
 - Simplified and clear OOBE user experience with percentage progress indicator for user-driven flows.
 - Deployment report for better troubleshooting.
+- Enable the desktop onboarding experience in Company Portal for user-driven and automatic deployments. For more information, see [Continue setup after desktop access](#continue-setup-with-the-desktop-onboarding-experience-in-company-portal).
 
 ## Improved experiences
 
@@ -116,6 +118,18 @@ Windows Autopilot device preparation also improves the user experience in the fo
 - The user is informed when the OOBE setup is complete.
 - When issues arise, you can export logs with ease.
 - The end user gets to the desktop faster.
+
+### Continue setup with the desktop onboarding experience in Company Portal
+
+The desktop onboarding experience in Company Portal extends device preparation beyond OOBE for both [user-driven](tutorial/user-driven/entra-join-workflow.md) and [automatic](tutorial/automatic/automatic-workflow.md) policies. Keep Company Portal and other essential apps selected in the device preparation policy so that they install before the user reaches the desktop. Additional required apps can install afterward.
+
+When the desktop onboarding experience in Company Portal is enabled, the app automatically opens after the user's initial sign-in to show required app installation progress and device compliance status. The experience is non-blocking, so users can begin working while the remaining setup continues.
+
+The experience indicates that provisioning is complete when the device is compliant and all tracked required apps have reached a final installation state of **Installed** or **Failed**.
+
+To enable the experience, set **Automatically launch the Company Portal app and display status for remaining configuration** to **Yes** in the device preparation policy's **Desktop onboarding settings**. Company Portal must be assigned as **Required** to the policy's device group, configured to install in the **System** context, and selected in the policy's **Apps** section.
+
+For requirements, setup steps, completion behavior, and limitations, see [the desktop onboarding experience in Company Portal](desktop-onboarding.md).
 
 ### Troubleshooting and reporting
 
@@ -173,7 +187,7 @@ Device association is optional. For the full capabilities and lifecycle, see [Ov
 
 ## Tutorial
 
-For tutorials with detailed instructions on configuring Windows Autopilot device preparation, see [Windows Autopilot device preparation scenarios](tutorial/scenarios.md).
+To compare user-driven and automatic deployment modes and choose a walkthrough, see [Windows Autopilot device preparation scenarios](tutorial/scenarios.md).
 
 ## Related content
 

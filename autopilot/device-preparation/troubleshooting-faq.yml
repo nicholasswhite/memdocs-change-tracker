@@ -26,6 +26,27 @@ summary: |-
 sections:
 - name: Windows Autopilot device preparation troubleshooting FAQ
   questions:
+  - question: Company Portal doesn't open after the initial sign-in.
+    answer: Check that the effective device preparation policy enables [the desktop onboarding experience in Company Portal](desktop-onboarding.md).
+      Verify the app's version, **System** installation context, **Required** device-group assignment, and selection in the
+      policy's **Apps** section. For more information, see [Requirements](desktop-onboarding.md#requirements).
+  - question: Company Portal doesn't open automatically after a restart.
+    answer: This behavior is expected. Company Portal automatically launches only after the initial sign-in. Open Company
+      Portal manually to return to the onboarding page. Until onboarding completes, the onboarding page appears when Company
+      Portal is opened.
+  - question: A required app isn't shown in the desktop onboarding experience in Company Portal.
+    answer: Check that the app's type is [supported](desktop-onboarding.md#limitations), its assignment is **Required**, and
+      it was part of the initial onboarding app set. Line-of-business (LOB) apps aren't currently shown. Apps assigned as
+      **Available**, or assignments changed after the initial set was captured, aren't added to that set.
+  - question: The desktop onboarding experience in Company Portal doesn't reach its completion state.
+    answer: Check the device compliance status and whether any tracked required apps are still installing. Provisioning is
+      complete when the device is compliant and all tracked required apps have reached a final installation state of **Installed**
+      or **Failed**. For more information, see [Onboarding completion](desktop-onboarding.md#onboarding-completion).
+  - question: An app installation fails during the desktop onboarding experience in Company Portal.
+    answer: |-
+      Review the app's installation status and error information in Intune. Collect Company Portal logs if needed. Don't treat the onboarding completion message as confirmation that the app installed. A failed app is also considered to have reached a final installation state.
+
+      To collect Company Portal logs, open **Help &amp; support** in Company Portal and select **Upload logs**. Provide the diagnostic information through the support channel established for your organization.
   - question: Export device information fails with "Export of device link information timed out. Please try again."
     answer: |-
       When exporting device information for [Windows Autopilot device association](tutorial/user-driven/entra-join-device-association.md#export-device-information-from-oobe) during the out-of-box experience (OOBE), the export might fail with the following message:

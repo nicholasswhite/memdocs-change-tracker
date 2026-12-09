@@ -1,7 +1,7 @@
 ---
 title: Use app-based Conditional Access policies with Intune
 description: Learn about using app-based Conditional Access policies with Microsoft Intune for both enrolled and unenrolled devices.
-ms.date: "2023-09-18T00:00:00Z"
+ms.date: '2026-12-01T00:00:00Z'
 ms.topic: how-to
 author: c-demello
 cmProducts:
@@ -22,7 +22,7 @@ spProducts:
 
 # Use app-based Conditional Access policies with Intune
 
-Microsoft Intune app protection policies work with Microsoft Entra Conditional Access to help protect your organizational data on devices your employees use. These policies work on devices that enroll with Intune and on employee owned devices that don't enroll. Combined, they're referred to as app-based Conditional Access.
+Microsoft Intune app protection policies work with Microsoft Entra Conditional Access to help protect your organizational data on devices your employees use. These policies work on devices that enroll with Intune and on employee owned devices that don't enroll. Combined, they're referred to as *app-based Conditional Access*.
 
 App-based Conditional Access with client app management adds a security layer that makes sure only client apps that support Intune app protection policies can access Exchange Online and other Microsoft 365 services.
 
@@ -50,27 +50,27 @@ App-based Conditional Access with client app management adds a security layer th
 
 ## Supported apps
 
-A list of apps that support app-based Conditional Access can be found in [Conditional Access: Conditions](https://learn.microsoft.com/en-us/entra/identity/conditional-access/concept-conditional-access-conditions#client-apps) in the Microsoft Entra documentation.
+A list of apps that support app-based Conditional Access can be found in [Conditional Access: Conditions](https://learn.microsoft.com/en-us/entra/identity/conditional-access/concept-conditional-access-conditions#client-apps).
 
 App-based Conditional Access [also supports line-of-business (LOB) apps](block-no-modern-auth.md), but these apps need to use [Microsoft 365 modern authentication](https://learn.microsoft.com/en-us/microsoft-365/enterprise/modern-auth-for-office-2013-and-2016?view=o365-worldwide&preserve-view=true).
 
 ## How app-based Conditional Access works
 
-App-based Conditional Access works by requiring a broker app to register the device with Microsoft Entra ID. The broker app can be Microsoft Authenticator on iOS, or Company Portal on Android. During authentication, Microsoft Entra ID checks whether the app is on the policy-approved list before granting access. The following diagram illustrates this process:
+App-based Conditional Access works by requiring a broker app to register the device with Microsoft Entra ID. The broker app can be Microsoft Authenticator on iOS, or Company Portal on Android. During authentication, Microsoft Entra ID checks whether the app is on the policy-approved list before it grants access. The following diagram illustrates this process:
 
-![App-based Conditional Access process illustrated in a flow-chart](media/app-based-policies/ca-intune-common-ways-3.png)
+![Diagram shows the App-based Conditional Access process illustrated in a flow-chart.](media/app-based-policies/ca-intune-common-ways-3.png)
 
-For a detailed technical overview, see [Client apps](https://learn.microsoft.com/en-us/entra/identity/conditional-access/concept-conditional-access-conditions#client-apps) in the Microsoft Entra documentation.
+For more information, see [Client apps](https://learn.microsoft.com/en-us/entra/identity/conditional-access/concept-conditional-access-conditions#client-apps).
 
 ## Create app-based Conditional Access policies
 
-Conditional Access is a Microsoft Entra technology. The Conditional Access node you access from the Microsoft Intune admin center is the same node you access from Microsoft Entra ID, so you don't need to switch between them to configure policies.
+Conditional Access is a Microsoft Entra technology. The Conditional Access node you access from the Microsoft Intune admin center is the same node you access from Microsoft Entra ID. You don't need to switch between them to configure policies.
 
-Before you create Conditional Access policies, you need to have [Intune app protection policies](../../app-management/protection/create-policy.md) applied to your apps.
+Before you create Conditional Access policies, you need to apply [Intune app protection policies](../../app-management/protection/create-policy.md) to your apps.
 
 > [!IMPORTANT]
 >
-> This section walks through the steps to add a simple app-based Conditional Access policy. You can use the same steps for other cloud apps. For more information, see [Plan Conditional Access deployment](https://learn.microsoft.com/en-us/entra/identity/conditional-access/plan-conditional-access).
+> This section shows how to add a simple app-based Conditional Access policy. You can use the same steps for other cloud apps. For more information, see [Plan Conditional Access deployment](https://learn.microsoft.com/en-us/entra/identity/conditional-access/plan-conditional-access).
 
 1. Sign in to the [Microsoft Intune admin center](https://go.microsoft.com/fwlink/?linkid=2109431).
 2. Select **Endpoint security** &gt; **Conditional Access** &gt; **Create new policy**.
@@ -80,7 +80,7 @@ Before you create Conditional Access policies, you need to have [Intune app prot
 6. Under **Access controls**, configure **Grant**. For example, select **Grant access** &gt; **Require approved client app** and **Require app protection policy**, then select **Require one of the selected controls**.
 7. Under **Enable policy**, select **On**, and then select **Create**.
 
-## Next steps
+## Related content
 
 - [Device-based Conditional Access with Intune](device-based-policies.md)
 - [Block apps that don't use modern authentication](block-no-modern-auth.md)
