@@ -1,7 +1,7 @@
 ---
 title: "What's new in version 2609 of Configuration Manager current branch"
 description: "Get details about changes and new capabilities introduced in version 2609 of Configuration Manager current branch."
-ms.date: '2026-11-05T00:00:00Z'
+ms.date: '2026-11-29T00:00:00Z'
 author: iceorbital
 cmProducts:
 - https://authoring-docs-microsoft.poolparty.biz/devrel/cbe4ca68-43ac-4375-aba5-5945a6394c20
@@ -27,9 +27,9 @@ spProducts:
 
 *Applies to: Configuration Manager (current branch)*
 
-Update 2609 for Configuration Manager current branch is available as an in-console update. Apply this update on sites that run version 2503 or later.
+Update 2609 for Configuration Manager current branch is delivered as an in-console update. Apply this update on sites that run version 2503 or later.
 
-As of October 26, 2026, version 2609 is globally available for all customers to install.
+The original generally available version 2609 update was released on October 26, 2026, and unpublished on November 11, 2026. The replacement update was released on December 11, 2026.
 
 Always review the latest checklist for installing this update. For more information, see [Checklist for installing update 2609](../../servers/manage/checklist-for-installing-update-2609.md). After you update a site, also review the [Post-update checklist](../../servers/manage/checklist-for-installing-update-2609.md#post-update-checklist).
 
@@ -95,6 +95,14 @@ All Configuration Manager C# applications that previously targeted .NET Framewor
 Configuration Manager updates Microsoft Visual C++ Redistributable to version 14.51.36247.
 
 ## Cloud management gateway
+
+### Blocking prerequisite check for CMG enhanced security
+
+A new upgrade prerequisite check requires **CMG enhanced security** to be enabled for existing cloud management gateways (CMGs). If enhanced security isn't enabled, the check blocks the upgrade.
+
+Before upgrading, in the Configuration Manager console, go to **Administration** &gt; **Cloud Services** &gt; **Cloud Management Gateway**, select the CMG, and select **CMG enhanced security**. Complete the workflow before retrying the prerequisite check.
+
+The workflow uses managed identities and the server app to access the CMG's Azure Storage account instead of storage account keys. For background, see [CMG enhanced security option](whats-new-in-version-2409.md#cmg-enhanced-security-option). For the workflow and required Azure permissions, see [CMG shared key access changes](../../servers/deploy/install/release-notes.md#cmg-shared-key-access-changes).
 
 ### Shared key access automatically disabled for CMG storage
 
