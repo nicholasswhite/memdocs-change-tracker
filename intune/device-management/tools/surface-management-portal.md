@@ -1,9 +1,10 @@
 ---
 title: "What is Microsoft Surface Management Portal?"
-description: Learn more about the features and capabilities of Microsoft Surface Management Portal.
+description: Manage Intune-enrolled Surface devices at scale with Microsoft Surface Management Portal. Learn how to view warranty
+  data, insights, and support activity.
 author: iceorbital
 ms.author: acabello
-ms.date: "2021-10-28T00:00:00Z"
+ms.date: '2026-12-03T00:00:00Z'
 ms.topic: concept-article
 cmProducts:
 - https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/062d60c9-ee0f-402e-a046-b4e67c3572d6
@@ -65,4 +66,4 @@ If a Surface device isn't working properly, the Microsoft Surface Diagnostic Too
 ## Next steps
 
 - Harness the power of Surface, Windows, and Office connected together through the cloud. To learn how to plan, deploy, and manage Microsoft Surface and Surface Hub devices, see [Microsoft Surface for IT professionals](https://learn.microsoft.com/en-us/surface/).
-- To get set up in Microsoft Intune quickly, step through the Intune guided scenarios. If you're new to Intune, set up your Intune tenant by following the [free trial quickstart](../../fundamentals/free-trial-sign-up.md).
+- To get set up in Microsoft Intune quickly, step through the Intune guided scenarios. If you're new to Intune, see the [free trial quickstart](../../fundamentals/free-trial-sign-up.md).

@@ -1,7 +1,7 @@
 ---
 title: "Managing elevation settings with Endpoint Privilege Management"
 description: View guidance on how to manage the Endpoint Privilege Management client, including reporting level and default elevation response.
-ms.date: '2026-10-16T00:00:00Z'
+ms.date: '2026-12-02T00:00:00Z'
 ms.topic: how-to
 author: MikeDano
 cmProducts:
@@ -26,13 +26,13 @@ To configure Endpoint Privilege Management (EPM) on devices, deploy *Windows ele
 - Set default rules for elevation requests for any files that don't match an elevation rule.
 - Configure what information EPM reports back to Intune.
 
-When EPM is enabled, the `C:\Program Files\Microsoft EPM Agent` folder is created along with the 'Microsoft EPM Agent Service' service, which is responsible for processing the EPM policies.
+When you enable EPM, the `C:\Program Files\Microsoft EPM Agent` folder is created along with the *Microsoft EPM Agent Service* service, which is responsible for processing the EPM policies.
 
 ## Policy scope and user assignments
 
 The *Windows elevation settings policy* configures the EPM client's settings. These client settings, including the default elevation response, are device-scoped and apply to all users on the device.
 
-You can assign a *Windows elevation settings policy* to groups that contain users or devices. Assigning the policy to a group that contains users doesn't change the scope of its settings or create a separate default elevation response for each user. Once applied, the device-scoped configuration remains effective until another configuration is applied. Signing in as a different user doesn't, by itself, replace that configuration.
+You can assign a *Windows elevation settings policy* to groups that contain users or devices. Assigning the policy to a group that contains users doesn't change the scope of its settings or create a separate default elevation response for each user. After you apply it, the device-scoped configuration remains effective until another configuration is applied. Signing in as a different user doesn't, by itself, replace that configuration.
 
 > [!IMPORTANT]
 >
@@ -42,10 +42,10 @@ You can assign a *Windows elevation settings policy* to groups that contain user
 
 Use *Windows elevation settings policy* when you want to:
 
-- **Enable or Disable Endpoint Privilege Management** on devices. When first enabled for EPM, the EPM components are installed.
+- Enable or Disable Endpoint Privilege Management on devices. When first enabled for EPM, the EPM components are installed.
 
   If a device has EPM disabled, the client components are deactivated on the next policy sync. There's a delay of seven days before the EPM components are removed. The delay helps to reduce the time it takes to restore EPM should a device accidentally have EPM disabled or its elevation settings policy unassigned.
-- **Set a Default elevation response** - Set a default response for an *elevation request* of any file that isn't managed by a *Windows elevation rule policy*. For this setting to have an effect, no rule can exist for the application **AND** an end user must *explicitly request* elevation through the *Run with elevated access* right-click menu. By default, this option is set to *Not Configured*. If no setting is configured, the EPM components fall back to their built-in default, which is to **deny all requests**.
+- Set a Default elevation response. Set a default response for an *elevation request* of any file that isn't managed by a *Windows elevation rule policy*. For this setting to have an effect, no rule can exist for the application and an end user must *explicitly request* elevation through the *Run with elevated access* right-click menu. By default, this option is set to *Not Configured*. If no setting is configured, the EPM components fall back to their built-in default, which is to **deny all requests**.
 
   > [!TIP]
   >
@@ -53,14 +53,14 @@ Use *Windows elevation settings policy* when you want to:
 
   Options include:
 
-  - **Deny all requests** (recommended) - This option blocks the *elevate request* action for files that aren't defined in a *Windows elevation rules policy*.
-  - **Require support approval** (recommended) - When support approval is required, an administrator must review elevation requests before the elevation is allowed.
-  - **Require user confirmation** - When user confirmation is required, you can choose from the same validation options as found for Windows elevation rules policy.
+  - **Deny all requests** (recommended). This option blocks the *elevate request* action for files that aren't defined in a *Windows elevation rules policy*.
+  - **Require support approval** (recommended). When support approval is required, an administrator must review elevation requests before the elevation is allowed.
+  - **Require user confirmation**. When user confirmation is required, you can choose from the same validation options as found for Windows elevation rules policy.
 
-    - **Validation options** - Set validation options when the default elevation response is defined as *Require user confirmation*. Options include:
+    - **Validation options**. Set validation options when the default elevation response is defined as *Require user confirmation*. Options include:
 
-      - **Business justification** - This option requires the end user to provide a justification before completing an elevation that is facilitated by the default elevation response.
-      - **Windows authentication** - This option requires the end user to authenticate before completing an elevation that is facilitated by the default elevation response.
+      - **Business justification**. This option requires the end user to provide a justification before completing an elevation that is facilitated by the default elevation response.
+      - **Windows authentication**. This option requires the end user to authenticate before completing an elevation that is facilitated by the default elevation response.
 
       > [!NOTE]
       >
@@ -68,10 +68,10 @@ Use *Windows elevation settings policy* when you want to:
 
   > [!CAUTION]
   >
-  > The *default elevation response* applies to all files that don't match an elevation rule, as a result the *Require user confirmation* setting allows all files to be elevated by default. If you're not seeking business justifications or credential prompts for elevations, we recommend use of *Deny all requests* or *Require support approval*.
-- **Send elevation data for reporting** - This setting controls whether your device shares diagnostic and usage data with Microsoft. Use the *Reporting scope* setting to control the data collected.
+  > The *default elevation response* applies to all files that don't match an elevation rule. As a result, the *Require user confirmation* setting allows all files to be elevated by default. If you're not seeking business justifications or credential prompts for elevations, we recommend use of *Deny all requests* or *Require support approval*.
+- **Send elevation data for reporting**. This setting controls whether your device shares diagnostic and usage data with Microsoft. Use the *Reporting scope* setting to control the data collected.
 
-  Diagnostic data is used by Microsoft to measure the health of the EPM client components. Usage data is used to show you elevations that happen within your tenant. For more information about the types of data and how it's stored, see [Data collection and privacy for Endpoint Privilege Management](ref-data-collection.md).
+  Diagnostic data is used by Microsoft to measure the health of the EPM client components. Usage data shows you elevations that happen in your tenant. For more information about the types of data and how it's stored, see [Data collection and privacy for Endpoint Privilege Management](ref-data-collection.md).
 
   Options include:
 
@@ -96,20 +96,20 @@ Use *Windows elevation settings policy* when you want to:
 
    [![Image of the evaluation settings configuration page.](media/manage-elevation-settings/evaluation-settings-policy.png)](media/manage-elevation-settings/evaluation-settings-policy.png#lightbox)
 
-   - **Endpoint Privilege Management**: Set to **Enabled** (default). When Enabled, a device uses Endpoint Privilege Management. When set to Disabled, the device doesn't use Endpoint Privilege Management, and immediately disables EPM if it was previously enabled. After seven days, the device will deprovision the components for Endpoint Privilege Management.
+   - **Endpoint Privilege Management**: Set to **Enabled** (default). When Enabled, a device uses Endpoint Privilege Management. When set to Disabled, the device doesn't use Endpoint Privilege Management, and immediately disables EPM if it was previously enabled. After seven days, the device deprovisions the components for Endpoint Privilege Management.
    - **Default elevation response**: Configure how this device manages elevation requests for files that don't match a rule:
 
      - **Not Configured**: This option functions the same as *Deny all requests*.
-     - **Deny all requests**: EPM doesn't facilitate the elevation of files and the user is shown a pop-up window with information about the denial. This configuration doesn't prevent users with administrative permissions from using *Run as administrator* to run unmanaged files.
+     - **Deny all requests**: EPM doesn't facilitate the elevation of files and the user is shown a dialog with information about the denial. This configuration doesn't prevent users with administrative permissions from using *Run as administrator* to run unmanaged files.
      - **Require support approval**: This behavior instructs EPM to prompt the user to submit a support approved request.
-     - **Require user confirmation**: The user receives a simple prompt to confirm their intent to run the file. You can also require more prompts that are available from the *Validation* drop down:
+     - **Require user confirmation**: The user receives a simple prompt to confirm their intent to run the file. You can also require more prompts that are available from the *Validation* dropdown list:
 
        - **Business justification**: Require the user to enter a justification for running the file. There's no required format for this justification. User input is saved and can be reviewed through logs if the *Reporting scope* includes collection of endpoint elevations.
        - **Windows authentication**: This option requires the user to authenticate using their organization credentials.
 
        > [!CAUTION]
        >
-       > The *default elevation response* applies to all files that don't match an elevation rule, as a result the *Require user confirmation* setting allows all files to be elevated by default. If you're not seeking additional auditing or credential prompts, we recommend use of *Deny all requests* or *Require support approval*.
+       > The *default elevation response* applies to all files that don't match an elevation rule. As a result, the *Require user confirmation* setting allows all files to be elevated by default. If you're not seeking auditing or credential prompts, we recommend use of *Deny all requests* or *Require support approval*.
    - **Send elevation data for reporting**: By default, this behavior is set to **Yes**. When set to yes, you can then configure a *Reporting scope*. When set to **No**, a device doesn't report diagnostic data or information about file elevations to Intune.
    - **Reporting scope**: Choose what type of information a device reports to Intune:
 
@@ -121,11 +121,9 @@ Use *Windows elevation settings policy* when you want to:
 
    When ready, select **Next** to continue.
 4. On the **Scope tags** page, select any desired scope tags to apply, then select **Next**.
-5. For **Assignments**, select the groups that receive the policy. For more information on assigning profiles, see [Assign user and device profiles](../device-configuration/assign-device-profile.md). Assigning this policy to a group that contains users doesn't make its settings user-scoped; see [Policy scope and user assignments](#policy-scope-and-user-assignments). Select **Next**.
+5. For **Assignments**, select the groups that receive the policy. For more information on assigning profiles, see [Assign user and device profiles](../device-configuration/assign-device-profile.md). Assigning this policy to a group that contains users doesn't make its settings user-scoped. see [Policy scope and user assignments](#policy-scope-and-user-assignments). Select **Next**.
 6. For **Review + create**, review your settings and then select **Create**. When you select *Create*, your changes are saved, and the profile is assigned. The policy is also shown in the policy list.
 
----
-
-## Next Steps
+## Next step
 
 [Next: Create an elevation rules policy &gt;](create-elevation-rules.md)

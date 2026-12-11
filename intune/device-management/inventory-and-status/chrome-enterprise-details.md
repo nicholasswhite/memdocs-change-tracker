@@ -1,7 +1,7 @@
 ---
 title: "View ChromeOS device information in Intune"
 description: View ChromeOS devices and details synced with the Chrome Enterprise connector in the Microsoft Intune admin center.
-ms.date: "2023-11-06T00:00:00Z"
+ms.date: '2026-12-03T00:00:00Z'
 ms.topic: how-to
 author: ilwu-microsoft
 cmProducts:
@@ -30,7 +30,7 @@ You can view synced devices in the **Devices** &gt; **All devices** list and thr
 
 To view ChromeOS devices and device details, you must be assigned a role with *read* permission for *Chrome Enterprise*.
 
-Devices must be enrolled before you can see them in the admin center. Enrollment for ChromeOS devices is done in the Google Admin center. You can create the connection before or after you enroll devices. For more information, see [Enroll ChromeOS devices in Google Admin console](https://support.google.com/chrome/a/answer/1360534) (opens Chrome Enterprise and Education Help).
+Devices must be enrolled before you can see them in the admin center. Enrollment for ChromeOS devices is done in the Google Admin center. You can create the connection before or after you enroll devices. For more information, see [Enroll ChromeOS devices in Google Admin console](https://support.google.com/chrome/a/answer/1360534).
 
 ## View ChromeOS devices
 
@@ -72,14 +72,16 @@ You can create dynamic device groups based on a [Google Admin organizational uni
 
    1. For **Membership type**, select **Dynamic Device**.
    2. Select **Add a dynamic query**.
-   3. For **Property**, select **enrollmentProfileName**. Select the **Operator**, depending on how you want the rule to work. For **Value**, enter the name of a Google Admin organizational unit.
+   3. For **Property**, select **enrollmentProfileName**.
+   4. Select the **Operator**, depending on how you want the rule to work.
+   5. For **Value**, enter the name of a Google Admin organizational unit.
 2. Create a scope tag for an Intune RBAC role. The scope tag determines the level of access for the Intune role. When you get to **Assignments**, include the dynamic device group you previously created. For more information, see [Use role-based access (RBAC) and scope tags for distributed IT](../../fundamentals/role-based-access-control/scope-tags.md#to-create-a-scope-tag).
 
    After you save the scope tag, it applies to every device that's part of the dynamic device group. The organizational unit's information syncs with the *enrollmentProfileName* device object property in Microsoft Entra ID, using the full path format shown in [System info](#system-info).
 
    For example: `/OU Level1/OU Level2`.
 
-   The maximum length of the string is 255 characters. Intune truncates the first part of the string if it exceeds the max number of characters.
+   The maximum length of the string is 255 characters. Intune truncates the first part of the string if it exceeds the maximum number of characters.
 
    For example: `/OU Level1/OU Level2/.../OU Level18` becomes `evel1/OU Level2/.../OU Level18`.
 
