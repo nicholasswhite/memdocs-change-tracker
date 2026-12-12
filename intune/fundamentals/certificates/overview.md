@@ -1,7 +1,8 @@
 ---
 title: "Use certificates for authentication in Microsoft Intune"
-description: Learn about Microsoft Intune's support for Simple Certificate Enrollment Protocol (SCEP), Public Key Cryptography Standards (PKCS) certificates.
-ms.date: "2024-10-04T00:00:00Z"
+description: Learn about Microsoft Intunes support for Simple Certificate Enrollment Protocol (SCEP), Public Key Cryptography
+  Standards (PKCS) certificates.
+ms.date: '2026-12-03T00:00:00Z'
 ms.topic: overview
 author: sdeines-msft
 cmProducts:
@@ -20,18 +21,18 @@ spProducts:
 
 # Use certificates for authentication in Microsoft Intune
 
-Use certificates with Intune to authenticate your users to applications and corporate resources through VPN, Wi-Fi, or email profiles. When you use certificates to authenticate these connections, your end users don't need to enter usernames and passwords, which can make their access seamless. Certificates are also used for signing and encryption of email using S/MIME.
+Use certificates with Intune to authenticate your users to applications and corporate resources through VPN, Wi-Fi, or email profiles. When you use certificates to authenticate these connections, your end users don't need to enter usernames and passwords, which can make their access seamless. Certificates are also used for signing and encryption of email by using S/MIME.
 
 ## Introduction to certificates with Intune
 
 Certificates provide authenticated access without delay through the following two phases:
 
-- Authentication phase: The user's authenticity is checked to confirm the user is who they claim to be.
-- Authorization phase: The user is subjected to conditions for which a determination is made on whether the user should be given access.
+- Authentication phase: Check to confirm the user is who they claim to be.
+- Authorization phase: Determine whether the user should be given access.
 
-Typical use scenarios for certificates include:
+Typical scenarios for certificates include:
 
-- Network authentication (for example, 802.1x) with device or user certs
+- Network authentication, for example, 802.1x, with device or user certs
 - Authenticating with VPN servers using device or user certs
 - Signing e-mail based on user certs
 
@@ -39,11 +40,11 @@ Intune supports Simple Certificate Enrollment Protocol (SCEP), Public Key Crypto
 
 - SCEP provisions certificates that are unique to each request for the certificate.
 - PKCS provisions each device with a unique certificate.
-- With Imported PKCS, you can deploy the same certificate that you've exported from a source, like an email server, to multiple recipients. This shared certificate is useful to ensure all your users or devices can then decrypt emails that were encrypted by that certificate.
+- With Imported PKCS, you can deploy the same certificate that you exported from a source, like an email server, to multiple recipients. This shared certificate is useful to ensure that all your users or devices can then decrypt emails that were encrypted by that certificate.
 
 To provision a user or device with a specific type of certificate, Intune uses a certificate profile.
 
-In addition to the three certificate types and provisioning methods, you need a trusted root certificate from a trusted Certification Authority (CA). The CA can be an on-premises Microsoft Certification Authority, or a [third-party Certification Authority](third-party-ca-scep.md). The trusted root certificate establishes a trust from the device to your root or intermediate (issuing) CA from which the other certificates are issued. To deploy this certificate, you use the *trusted certificate* profile, and deploy it to the same devices and users that receive the certificate profiles for SCEP, PKCS, and imported PKCS.
+In addition to the three certificate types and provisioning methods, you need a trusted root certificate from a trusted Certification Authority (CA). The CA can be an on-premises Microsoft Certification Authority, or a [third-party Certification Authority](third-party-ca-scep.md). The trusted root certificate establishes a trust from the device to your root or intermediate (issuing) CA from which the other certificates are issued. To deploy this certificate, use the *trusted certificate* profile. Deploy it to the same devices and users that receive the certificate profiles for SCEP, PKCS, and imported PKCS.
 
 > [!TIP]
 >
@@ -53,6 +54,7 @@ In addition to the three certificate types and provisioning methods, you need a 
 
 - **A Certification Authority**. Your CA is the source of trust that the certificates reference for authentication. You can use a Microsoft CA or a third-party CA.
 - **On-premises infrastructure**. The infrastructure you require depends on the certificate types you use:
+
   - [SCEP](scep-infrastructure.md)
   - [PKCS](../../device-configuration/certificates/pkcs-profiles.md)
   - [Imported PKCS](../../device-configuration/certificates/imported-pfx-profiles.md)
@@ -62,14 +64,14 @@ With a trusted root certificate deployed, you're ready to deploy certificate pro
 
 ### Which certificate profile to use
 
-The following comparisons aren't comprehensive but intended to help distinguish the use of the different certificate profile types.
+The following comparisons aren't comprehensive. Use them to help distinguish the use of the different certificate profile types.
 
 | Profile type | Details |
 | --- | --- |
 | Trusted certificate | Use to deploy the public key (certificate) from a root CA or intermediary CA to users and devices to establish a trust back to the source CA. Other certificate profiles require the trusted certificate profile and its root certificate. |
 | SCEP certificate | Deploys a template for a certificate request to users and devices. Each certificate that's provisioned using SCEP is unique and tied to the user or device that requests the certificate.   With SCEP, you can deploy certificates to devices that lack a user affinity, including use of SCEP to provision a certificate on KIOSK or user-less device. |
 | PKCS certificate | Deploys a template for a certificate request that specifies a certificate type of either user or device.    - Requests for a certificate type of user always require user affinity. When deployed to a user, each of the user's devices receives a unique certificate. When deployed to a device with a user, that user is associated with the certificate for that device. When deployed to a userless device, no certificate is provisioned.   - Templates with a certificate type of device don't require user affinity to provision a certificate. Deployment to a device provisions the device. Deployment to a user provisions the device the user is signed in to with a certificate. |
-| PKCS imported certificate | Deploys a single certificate to multiple devices and users, which supports scenarios like S/MIME signing and encryption. For example, by deploying the same certificate to each device, each device can decrypt email received from that same email server.   Other certificate deployment methods are insufficient for this scenario, as SCEP creates a unique certificate for each request, and PKCS associates a different certificate for each user, with different users receiving different certificates. |
+| PKCS imported certificate | Deploys a single certificate to multiple devices and users, which supports scenarios like S/MIME signing and encryption. For example, by deploying the same certificate to each device, each device can decrypt email received from that same email server.   Other certificate deployment methods are insufficient for this scenario because SCEP creates a unique certificate for each request, and PKCS associates a different certificate for each user, with different users receiving different certificates. |
 
 ## Intune supported certificates and usage
 
@@ -81,7 +83,7 @@ The following comparisons aren't comprehensive but intended to help distinguish 
 
 To deploy these certificates, create and assign certificate profiles to devices.
 
-Each individual certificate profile you create supports a single platform. For example, if you use PKCS certificates, you create PKCS certificate profile for Android and a separate PKCS certificate profile for iOS/iPadOS. If you also use SCEP certificates for those two platforms, you create a SCEP certificate profile for Android, and another for iOS/iPadOS.
+Each individual certificate profile you create supports a single platform. For example, if you use PKCS certificates, you create a PKCS certificate profile for Android and a separate PKCS certificate profile for iOS/iPadOS. If you also use SCEP certificates for those two platforms, you create a SCEP certificate profile for Android, and another for iOS/iPadOS.
 
 ### General considerations when you use a Microsoft Certification Authority
 
@@ -89,7 +91,7 @@ When you use a Microsoft Certification Authority (CA):
 
 - To use SCEP certificate profiles:
 
-  - [setup a Network Device Enrollment Service (NDES) server](scep-infrastructure.md#set-up-ndes) for use with Intune.
+  - [Set up a Network Device Enrollment Service (NDES) server](scep-infrastructure.md#set-up-ndes) for use with Intune.
   - [Install the Certificate Connector for Microsoft Intune](connector/setup-connector.md).
 - To use PKCS certificate profiles:
 
@@ -114,7 +116,7 @@ When you use a third-party (non-Microsoft) Certification Authority (CA):
   - Configure integration with a third-party CA from [one of our supported partners](third-party-ca-scep.md#third-party-certification-authority-partners). Setup includes following the instructions from the third-party CA to complete integration of their CA with Intune.
   - [Create an application in Microsoft Entra ID](third-party-ca-scep.md#set-up-third-party-ca-integration) that delegates rights to Intune to do SCEP certificate challenge validation.
 
-  For more information, see [Set up third-party CA integration](third-party-ca-scep.md#set-up-third-party-ca-integration)
+  For more information, see [Set up third-party CA integration](third-party-ca-scep.md#set-up-third-party-ca-integration).
 - PKCS imported certificates require use of the Microsoft Intune Certificate Connector. See [Install the Certificate Connector for Microsoft Intune](connector/setup-connector.md).
 - Deploy certificates by using the following mechanisms:
 
@@ -153,16 +155,10 @@ When you use a third-party (non-Microsoft) Certification Authority (CA):
 
 ## Related content
 
-More resources:
-
 - [Use S/MIME to sign and encrypt emails](../../device-security/certificates/s-mime.md)
 - [Use third-party certification authority](third-party-ca-scep.md)
-
-Create certificate profiles:
-
 - [Configure a trusted certificate profile](../../device-configuration/certificates/trusted-root-profiles.md)
 - [Configure infrastructure to support SCEP certificates with Intune](scep-infrastructure.md)
 - [Configure and manage PKCS certificates with Intune](../../device-configuration/certificates/pkcs-profiles.md)
 - [Create a PKCS imported certificate profile](../../device-configuration/certificates/imported-pfx-profiles.md#create-a-pkcs-imported-certificate-profile)
-
-Learn about the [Certificate Connector for Microsoft Intune](connector/setup-connector.md)
+- [Certificate Connector for Microsoft Intune](connector/setup-connector.md)

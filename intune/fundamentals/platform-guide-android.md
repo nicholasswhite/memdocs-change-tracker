@@ -1,9 +1,10 @@
 ---
 title: "Deployment guide: Manage Android devices in Microsoft Intune"
-description: Learn the recommended processes to manage Android devices in Microsoft Intune.
+description: Manage Android devices in Microsoft Intune with this deployment guide. Set up enrollment, compliance rules, apps,
+  and security policies.
 author: iceorbital
 ms.author: acabello
-ms.date: "2025-04-15T00:00:00Z"
+ms.date: '2026-12-03T00:00:00Z'
 ms.topic: install-set-up-deploy
 ms.reviewer: cchristenson
 cmProducts:
@@ -24,7 +25,7 @@ Intune supports the mobile device management (MDM) of Android devices to give pe
 
 ## Prerequisites
 
-Before you begin, complete these prerequisites to enable Android device management in Intune. For more detailed information about how to set up, onboard, or move to Intune, see the [Intune setup deployment guide](setup-migration.md).
+Before you begin, complete these prerequisites to enable Android device management in Intune. For more information, see [the Intune setup deployment guide](setup-migration.md).
 
 - [Add users](tenant-administration/add-users.md) and [groups](tenant-administration/add-groups.md)
 - [Assign licenses to users](assign-licenses.md)
@@ -50,7 +51,7 @@ Use the [Microsoft Intune planning guide](planning-guide.md) for help with plann
 
 ## Create compliance rules
 
-Use compliance policies to define the rules and conditions that users and devices should meet to access your organization's protected resources. You can also create Conditional Access policies, which work alongside your device compliance results to block access to resources from noncompliant devices. For a detailed explanation about compliance policies and how to get started, see [Use compliance policies to set rules for devices you manage with Intune](../device-security/compliance/overview.md).
+Use compliance policies to define the rules and conditions that users and devices should meet to access your organization's protected resources. You can also create Conditional Access policies, which work alongside your device compliance results to block access to resources from noncompliant devices. For more information, see [Use compliance policies to set rules for devices you manage with Intune](../device-security/compliance/overview.md).
 
 The following tasks apply to both Android Enterprise and Android device administrator platforms.
 
@@ -59,7 +60,7 @@ The following tasks apply to both Android Enterprise and Android device administ
 | [Create a compliance policy](../device-security/compliance/create-policy.md) | Get step-by-step guidance on how to create and assign a compliance policy to user and device groups. |
 | [Add actions for noncompliance](../device-security/compliance/configure-noncompliance-actions.md) | Choose what happens when devices no longer meet the conditions of your compliance policy. You can add actions for noncompliance when you configure a device compliance policy, or later by editing the policy. |
 | Create [a device-based](https://learn.microsoft.com/en-us/entra/identity/conditional-access/policy-all-users-device-compliance) or [app-based](https://learn.microsoft.com/en-us/intune/device-security/conditional-access-integration/create-app-based-policy) Conditional Access policy. | Specify the app or services you want to protect and define the conditions for access. |
-| [Block access to apps that don't use modern authentication](../device-security/conditional-access-integration/block-no-modern-auth.md) | Create an app-based Conditional Access policy to block apps that use authentication methods other than OAuth2. For example, you can block apps that use basic and form-based authentication. Before you block any access, sign in to Microsoft Entra ID and review the [authentication methods activity report](https://learn.microsoft.com/en-us/azure/active-directory/authentication/howto-authentication-methods-activity) to see if users are using basic authentication to access essential things (like meeting room calendar kiosks) you forgot about or are unaware of. |
+| [Block access to apps that don't use modern authentication](../device-security/conditional-access-integration/block-no-modern-auth.md) | Create an app-based Conditional Access policy to block apps that use authentication methods other than OAuth2. For example, you can block apps that use basic and form-based authentication. Before you block any access, sign in to Microsoft Entra ID and review the [authentication methods activity report](https://learn.microsoft.com/en-us/azure/active-directory/authentication/howto-authentication-methods-activity) to see if users are using basic authentication to access essential things, like meeting room calendar kiosks, you forgot about or are unaware of. |
 
 ## Configure endpoint security
 
@@ -77,7 +78,7 @@ The following tasks apply to both Android Enterprise and Android device administ
 
 ## Configure device settings
 
-Use Microsoft Intune to enable or disable settings and features on devices. To configure and enforce these settings, create a device profile and then assign the profile to groups in your organization. Devices receive the profile once they enroll.
+Use Microsoft Intune to enable or disable settings and features on devices. To configure and enforce these settings, create a device profile and then assign the profile to groups in your organization. Devices receive the profile when they enroll.
 
 | Task | Detail | Platform |
 | --- | --- | --- |
@@ -101,13 +102,13 @@ Set up authentication methods in Intune to ensure that only authorized people ac
 | [Require multi-factor authentication (MFA)](../device-enrollment/configure-multifactor-authentication.md) | Require people to supply two forms of credentials at time of enrollment. | Android Enterprise |
 | [Create a trusted certificate profile](../device-configuration/certificates/trusted-root-profiles.md) | Create and deploy a trusted certificate profile before you create a SCEP, PKCS, or PKCS imported certificate profile. The trusted certificate profile deploys the trusted root certificate to devices using SCEP, PKCS, and PKCS imported certificates. | Android Enterprise, Android device administrator |
 | [Use SCEP certificates with Intune](certificates/scep-infrastructure.md) | Learn what's needed to use SCEP certificates with Intune, and configure the required infrastructure. After you do that, you can [create a SCEP certificate profile](../device-configuration/certificates/scep-profiles.md) or [set up a third-party certification authority with SCEP](certificates/third-party-ca-scep.md). | Android Enterprise |
-| [Use PKCS certificates with Intune](../device-configuration/certificates/pkcs-profiles.md) | Configure required infrastructure (such as on-premises certificate connectors), export a PKCS certificate, and add the certificate to an Intune device configuration profile. | Android Enterprise, Android device administrator |
+| [Use PKCS certificates with Intune](../device-configuration/certificates/pkcs-profiles.md) | Configure required infrastructure, such as on-premises certificate connectors, export a PKCS certificate, and add the certificate to an Intune device configuration profile. | Android Enterprise, Android device administrator |
 | [Use imported PKCS certificates with Intune](../device-configuration/certificates/imported-pfx-profiles.md) | Set up imported PKCS certificates, which enable you to [set up and use S/MIME to encrypt email](../device-security/certificates/s-mime.md). | Android Enterprise, Android device administrator |
 | [Set up a derived credentials issuer](../device-security/certificates/derived-credentials.md) | Provision Android devices with certificates that are derived from user smart cards. | Android Enterprise |
 
 ## Deploy apps
 
-As you set up apps and app policies, think about your organization's requirements, such as the platforms you'll support, the tasks people need to do, the type of apps they need to complete those tasks, and the groups who need those apps. You can use Intune to manage the whole device (including apps) or use Intune to manage apps only.
+As you set up apps and app policies, think about your organization's requirements, such as the platforms you support, the tasks people need to do, the type of apps they need to complete those tasks, and the groups who need those apps. You can use Intune to manage the whole device, including apps, or use Intune to manage apps only.
 
 | Task | Detail | Platform |
 | --- | --- | --- |
@@ -124,7 +125,7 @@ As you set up apps and app policies, think about your organization's requirement
 | [Create an app configuration policy](../app-management/configuration/configure-managed-android.md) | Apply custom configuration settings to Android apps on enrolled devices. You can also apply these types of policies [to managed apps, without device enrollment](../app-management/configuration/configure-managed-apps.md). | Android Enterprise, Android device administrator |
 | [Configure Microsoft Edge](../app-management/configuration/configure-edge-ios-android.md) | Use Intune app protection and configuration policies with Microsoft Edge for Android to ensure that corporate websites are accessed with safeguards in place. | Android Enterprise, Android device administrator |
 | [Configure Google Chrome](../app-management/configuration/configure-chrome-android.md) | Use an Intune app configuration policy to configure Google Chrome on Android devices enrolled in Intune. | Android Enterprise |
-| [Configure Microsoft Managed Home Screen app](../app-management/configuration/configure-managed-home-screen.md) | Set up Managed Home Screen on corporate-owned Android Enterprise dedicated devices enrolled via Intune and running in multi-app kiosk mode. | Android Enterprise |
+| [Configure Microsoft Managed Home Screen app](../app-management/configuration/configure-managed-home-screen.md) | Set up Managed Home Screen on corporate-owned Android Enterprise dedicated devices enrolled by using Intune and running in multi-app kiosk mode. | Android Enterprise |
 | [Configure Microsoft Launcher app](../app-management/configuration/configure-launcher-android.md) | Configure Microsoft Launcher to customize the home screen experience on your organization's fully managed devices. | Android Enterprise |
 | [Configure Microsoft Office apps](../app-management/configuration/configure-microsoft-365-mobile.md) | Use Intune app protection and configuration policies with Office apps to ensure that corporate files are accessed with safeguards in place. | Android Enterprise |
 | [Configure Microsoft Teams](../app-management/configuration/configure-teams-mobile.md) | Use Intune app protection and configuration policies with Teams to ensure that collaborative team experiences are accessed with safeguards in place. | Android Enterprise |
@@ -151,8 +152,8 @@ For information about each enrollment method and how to choose one that's right 
 | [Set up work profile enrollment for corporate-owned devices](../device-enrollment/android/setup-corporate-work-profile.md) | Set up work profile management for corporate-owned devices intended for work and personal use. This enrollment method creates a separate area on the device for work-related data so that personal things remain unaffected. | Android Enterprise |
 | [Set up enrollment for dedicated devices](../device-enrollment/android/setup-dedicated.md) | Set up enrollment for corporate-owned, single-use, kiosk-style devices. | Android Enterprise |
 | [Set up enrollment for fully managed devices](../device-enrollment/android/setup-fully-managed.md) | Set up enrollment for corporate-owned devices that are associated with a single user and used exclusively for work. | Android Enterprise |
-| [Enroll dedicated, fully managed, or corporate-owned work-profile devices](../device-enrollment/android/ref-corporate-methods.md) | After you've set up Intune for Android Enterprise enrollment, enroll devices using one of the five supported enrollment methods. | Android Enterprise |
-| [Set up device administrator enrollment](../device-enrollment/android/manage-device-administrator.md) | Set up Android device administrator enrollment. This method of managing devices has been superseded by Android Enterprise, so we don't recommend enrolling new devices this way. | Android device administrator |
+| [Enroll dedicated, fully managed, or corporate-owned work-profile devices](../device-enrollment/android/ref-corporate-methods.md) | After you set up Intune for Android Enterprise enrollment, enroll devices using one of the five supported enrollment methods. | Android Enterprise |
+| [Set up device administrator enrollment](../device-enrollment/android/manage-device-administrator.md) | Set up Android device administrator enrollment. This method of managing devices has been superseded by Android Enterprise. We no longer recommend enrolling new devices this way. | Android device administrator |
 | [Use Samsung Knox Mobile Enrollment to automatically enroll Android devices](../device-enrollment/android/setup-samsung-knox-mobile.md) | Set up Intune for Samsung Knox Mobile Enrollment (KME), which enables you to automatically enroll large numbers of corporate-owned Android devices. | Android Enterprise, Android device administrator |
 | [Identify devices as corporate-owned](../device-enrollment/add-corporate-identifiers.md) | Assign corporate-owned status to devices to enable more management and identification capabilities in Intune. | Android Enterprise, Android device administrator |
 | [Change device ownership](../device-enrollment/add-corporate-identifiers.md#change-device-ownership) | After a device has been enrolled, you can change its ownership label in Intune to corporate-owned or personal-owned. This adjustment changes the way you can manage the device. | Android Enterprise, Android device administrator |
@@ -160,19 +161,17 @@ For information about each enrollment method and how to choose one that's right 
 
 ## Run remote actions
 
-After devices are set up, you can use remote actions in Intune to manage and troubleshoot devices from a distance. Availability varies by device platform. If an action is absent or disabled in the portal, then it isn't supported on the device.
+After you set up devices, use remote actions in Intune to manage and troubleshoot devices from a distance. Availability varies by device platform. If an action is absent or disabled in the portal, then it isn't supported on the device.
 
 | Task | Detail |
 | --- | --- |
-| [Run remote actions in Intune](../device-management/actions/index.md) | Learn how to drill down and remotely manage and troubleshoot individual devices in Intune. This article lists all remote actions available in Intune and links to those procedures. |
+| [Run remote actions in Intune](../device-management/actions/index.md) | Learn how to drill down and remotely manage and troubleshoot individual devices in Intune. This article lists remote actions available in Intune and links to those procedures. |
 | [Remediate vulnerabilities identified by Microsoft Defender for Endpoint](../device-security/microsoft-defender/remediate-vulnerabilities.md) | Integrate Intune with Microsoft Defender for Endpoint to take advantage of Defender's threat and vulnerability management, and use Intune to remediate endpoint weakness identified by Defender's vulnerability management capability. |
 | [Wipe corporate data from Intune-managed apps](../app-management/protection/wipe-corporate-data.md) | Selectively remove work-related data from a device. |
 
-## Next steps
-
-Check out these enrollment tutorials to learn how to do some of the top tasks in Intune. Tutorials are 100 – 200 level content for people new to Intune or a specific scenario.
+## Related content
 
 - [Walk through Intune admin center](tutorial-admin-center-walkthrough.md)
 - [Configure Slack to use Intune for enterprise mobility management (EMM) and app configuration](../app-management/configuration/tutorial-configure-slack.md)
 
-For the iOS/iPadOS version of this guide, see [Deployment guide: Manage iOS/iPadOS devices in Microsoft Intune](platform-guide-ios-ipados.md).
+For the iOS/iPadOS version of this article, see [Deployment guide: Manage iOS/iPadOS devices in Microsoft Intune](platform-guide-ios-ipados.md).
