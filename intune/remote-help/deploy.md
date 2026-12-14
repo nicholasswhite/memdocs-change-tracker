@@ -1,7 +1,7 @@
 ---
 title: "Deploying Remote Help with Microsoft Intune"
 description: Follow the steps to deploy Remote Help with Microsoft Intune on Windows, macOS, and Android Enterprise.
-ms.date: "2026-08-13T00:00:00Z"
+ms.date: '2026-12-09T00:00:00Z'
 ms.topic: how-to
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1023
@@ -86,7 +86,7 @@ Attended support refers to sessions in which an end user participates and grants
 
 Directly download the latest version of Remote Help from Microsoft at [aka.ms/downloadremotehelp](https://aka.ms/downloadremotehelp).
 
-The most recent version of Remote Help is **5.2.1037.0**.
+The most recent version of Remote Help for Windows attended support is **5.2.1284.0**.
 
 #### Unattended support
 
