@@ -3,14 +3,16 @@ metadata:
   title: Windows Autopilot device preparation troubleshooting FAQ
   description: Use this information to understand and troubleshoot some common Windows Autopilot device preparation issues
     that you might encounter.
-  ms.date: '2026-10-23T00:00:00Z'
+  ms.date: '2026-12-14T00:00:00Z'
   ms.collection: M365-modern-desktop
   ms.topic: faq
+  ai-usage: ai-assisted
   author: madakeva
   cmProducts:
   - https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4b132a0c-342a-42eb-91ff-8159e1ed413d
   moniker_range_name: ''
   ms.author: madakeva
+  ms.custom: msecd-doc-authoring-1033
   ms.service: windows-client
   ms.subservice: autopilot
   ms.suite: ems
@@ -27,9 +29,10 @@ sections:
 - name: Windows Autopilot device preparation troubleshooting FAQ
   questions:
   - question: Company Portal doesn't open after the initial sign-in.
-    answer: Check that the effective device preparation policy enables [the desktop onboarding experience in Company Portal](desktop-onboarding.md).
-      Verify the app's version, **System** installation context, **Required** device-group assignment, and selection in the
-      policy's **Apps** section. For more information, see [Requirements](desktop-onboarding.md#requirements).
+    answer: |-
+      Check that the effective device preparation policy enables [the desktop onboarding experience in Company Portal](desktop-onboarding.md). Verify the app's version, **System** installation context, **Required** device-group assignment, and selection in the policy's **Apps** section. For more information, see [Requirements](desktop-onboarding.md#requirements).
+
+      If Windows Autopilot device preparation fails during the out-of-box experience (OOBE), the desktop onboarding experience in Company Portal doesn't launch.
   - question: Company Portal doesn't open automatically after a restart.
     answer: This behavior is expected. Company Portal automatically launches only after the initial sign-in. Open Company
       Portal manually to return to the onboarding page. Until onboarding completes, the onboarding page appears when Company

@@ -136,6 +136,6 @@ The following items within the console provide app related functionality:
 
 For more information about apps, see [Add apps to Microsoft Intune](deployment/index.md).
 
-## Next steps
+## Next step
 
 - [Add an app to Microsoft Intune](deployment/index.md)

@@ -2,7 +2,7 @@
 title: Configure the desktop onboarding experience in Company Portal
 description: Configure the desktop onboarding experience in Company Portal to show required app progress and device compliance
   after Windows Autopilot device preparation.
-ms.date: '2026-12-07T00:00:00Z'
+ms.date: '2026-12-14T00:00:00Z'
 ai-usage: ai-assisted
 author: madakeva
 cmProducts:
@@ -11,7 +11,7 @@ cmProducts:
 - https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
 moniker_range_name: ''
 ms.author: madakeva
-ms.custom: msecd-doc-authoring-1032
+ms.custom: msecd-doc-authoring-1033
 ms.service: windows-client
 ms.subservice: autopilot
 ms.suite: ems
@@ -46,6 +46,10 @@ The desktop onboarding experience in Company Portal extends the Windows Autopilo
 | --- | --- |
 | **During OOBE** | The device joins Microsoft Entra ID, enrolls in Intune, installs the selected apps, and runs the selected scripts. Company Portal must be installed during this phase. |
 | **After the user reaches the desktop** | Company Portal automatically opens the Desktop onboarding page. The page shows required app installation progress and device compliance status while the remaining setup continues. |
+
+> [!NOTE]
+>
+> If Windows Autopilot device preparation fails during OOBE, the desktop onboarding experience in Company Portal doesn't launch.
 
 Selecting an app in the device preparation policy and assigning an app as **Required** are separate actions:
 

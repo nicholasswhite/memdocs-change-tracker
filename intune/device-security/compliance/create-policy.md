@@ -1,5 +1,5 @@
 ---
-title: "Create a compliance policy in Microsoft Intune"
+title: Create a device compliance policy in Microsoft Intune
 description: Create device compliance policies for Microsoft Intune.
 ms.date: "2026-07-02T00:00:00Z"
 ms.topic: how-to
@@ -22,15 +22,19 @@ spProducts:
 - https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
 ---
 
-# Create a compliance policy in Microsoft Intune
+# Create a device compliance policy in Microsoft Intune
 
 Device compliance policies are a key feature when using Intune to protect your organization's resources. In Intune, you can create rules and settings that devices must meet to be considered compliant, such as a minimum OS version. If the device isn't compliant, you can block access to data and resources by using [Conditional Access](../conditional-access-integration/overview.md).
 
 You can also take actions for noncompliance, such as sending a notification email to the user. For an overview of what compliance policies do, and how they're used, see [get started with device compliance](overview.md).
 
+> [!IMPORTANT]
+>
+> This article covers standard device compliance policies. For Windows software compliance policies, see [Software compliance policies for Windows devices](software-compliance-policy-windows.md).
+
 This article:
 
-- Lists the prerequisites and steps to create a compliance policy.
+- Lists the prerequisites and steps to create a device compliance policy.
 - Shows you how to assign the policy to your user and device groups.
 - Describes other features, including scope tags to "filter" your policies, and steps you can take on devices that aren't compliant.
 - Lists the check-in refresh cycle times when devices receive policy updates.
@@ -107,8 +111,8 @@ For more information about using custom compliance settings, including supported
    - [iOS/iPadOS](ref-ios-ipados-settings.md)
    - [Linux](ref-linux-settings.md)
    - [macOS](ref-macos-settings.md)
-   - [Windows 8.1 and later](ref-windows-8-1-settings.md)
    - [Windows](ref-windows-settings.md)
+   - [Windows 8.1 and later](ref-windows-8-1-settings.md)
 7. Optionally, add custom settings for supported platforms.
 
    > [!TIP]
