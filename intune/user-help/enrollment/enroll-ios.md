@@ -1,7 +1,7 @@
 ---
 title: "Set up personal iOS device for work or school"
 description: Describes how to enroll and register a personal iPhone or iPad for work or school using Intune Company Portal.
-ms.date: '2026-10-03T00:00:00Z'
+ms.date: '2026-12-15T00:00:00Z'
 author: rishitasarin-ms
 cmProducts:
 - https://authoring-docs-microsoft.poolparty.biz/devrel/5686b492-7c45-4088-8291-ecc0458747d3
@@ -52,6 +52,10 @@ Initiate enrollment in the Settings app by signing in with your work or school a
 - Stable Wi-Fi connection
 
 If this method is unavailable on your device, enroll your device with the Company Portal app or by using web enrollment.
+
+> [!IMPORTANT]
+>
+> In iOS/iPadOS 27.2, you might see a **Remove Existing App** screen for Microsoft Authenticator during enrollment. Select **Skip**, not **Remove App**, to keep your existing Authenticator app and account information. Removing the app can delete the account information you use to sign in. If you already removed the app and need help signing in, contact your organization's support person.
 
 1. Open the Settings app on your device.
 2. Go to **General** &gt; **VPN &amp; Device Management**.
