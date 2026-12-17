@@ -1,7 +1,7 @@
 ---
 title: "Intune data platform schema"
 description: Review the Microsoft Intune data platform schema for device queries and inventory. Discover supported properties and data types to efficiently manage and report on your devices with Intune.
-ms.date: '2026-10-26T00:00:00Z'
+ms.date: '2026-12-16T00:00:00Z'
 ms.topic: reference
 author: dagerrit
 cmProducts:
@@ -545,7 +545,7 @@ These properties require supervised devices running iOS 27 or later or iPadOS 27
 
 ## `SimInfo`
 
-> **Description**: Information on the SIM cards found on the device  
+> **Description**: Reports information about SIM cards and embedded SIM (eSIM) profiles collected from managed devices.  
 >  **Supported platforms**: Android, iOS, iPadOS, macOS, Windows  
 >  **Supported for**: Device query for multiple devices, Inventory.
 
@@ -568,6 +568,21 @@ These properties require supervised devices running iOS 27 or later or iPadOS 27
 | `Label` | String | Label the user assigned to the SIM. | iOS, iPadOS |
 | `PhoneNumber` | String | Phone Number associated with the SIM. | Android, iOS, iPadOS |
 | `SubscriberCarrierNetwork` | String | Name of the home carrier network. | Android, iOS, iPadOS |
+| `EntityId` | String | Composite inventory identifier for the eSIM profile instance. | Windows |
+| `IsEnabled` | Boolean | Indicates whether the eSIM profile is enabled. | Windows |
+| `State` | enum | Current profile installation state. Possible values: `unknown`, `installing`, `installed`, `deleting`, `error`, `unknownFutureValue`. | Windows |
+| `ErrorDetail` | enum | Error associated with profile download or installation. Possible values: `none`, `cardGeneralFailure`, `confirmationCodeIncorrect`, `confirmationCodeMissing`, `confirmationCodeMaxRetriesExceeded`, `forbiddenByPolicy`, `invalidMatchingId`, `noEligibleProfileForThisDevice`, `notEnoughSpaceOnCard`, `operationAborted`, `profileEidMismatch`, `profileNotAvailableForNewBinding`, `profileNotReleasedByOperator`, `remoteServerGeneralFailure`, `remoteServerUnreachable`, `timeoutWaitingForUserConsent`, `operationProhibitedByProfileClass`, `provisioningProfileNotPresent`, `noCorrespondingRequest`, `timeoutWaitingForResponse`, `iccidAlreadyExists`, `profileProcessingError`, `remoteServerNotTrusted`, `profileDownloadMaxRetriesExceeded`, `winhttpNameNotResolved`, `winhttpOperationCancelled`, `statusUnspecified`, `inProgress`, `pendingUserAction`, `errorSetupInProgress`, `errorUserDenied`, `internalError`, `errorIccIdNotFound`, `errorMultipleActiveEsimsNoAvailableSlot`, `unknownFutureValue`. | Windows |
+| `MatchingId` | String | Activation-code token used to download the profile. | Windows |
+| `ServerName` | String | Fully qualified domain name of the Subscription Manager Data Preparation+ (SM-DP+) server. | Windows |
+| `ConfiguredBy` | String | Indicates whether a user or an administrator configured the profile. | Windows |
+| `DownloadServerName` | String | Name of the SM-DP+ server or discovery server used to download profiles. | Windows |
+| `AutoEnable` | Boolean | Indicates whether a discovered profile should be enabled automatically after installation. | Windows |
+| `DiscoveryState` | enum | Current state of the download-server discovery operation. Possible values: `unknown`, `requested`, `executing`, `completed`, `failed`, `unknownFutureValue`. | Windows |
+| `DownloadErrorDetail` | enum | Error associated with profile download and installation on the download server. Possible values: `none`, `cardGeneralFailure`, `confirmationCodeIncorrect`, `confirmationCodeMissing`, `confirmationCodeMaxRetriesExceeded`, `forbiddenByPolicy`, `invalidMatchingId`, `noEligibleProfileForThisDevice`, `notEnoughSpaceOnCard`, `operationAborted`, `profileEidMismatch`, `profileNotAvailableForNewBinding`, `profileNotReleasedByOperator`, `remoteServerGeneralFailure`, `remoteServerUnreachable`, `timeoutWaitingForUserConsent`, `operationProhibitedByProfileClass`, `provisioningProfileNotPresent`, `noCorrespondingRequest`, `timeoutWaitingForResponse`, `iccidAlreadyExists`, `profileProcessingError`, `remoteServerNotTrusted`, `profileDownloadMaxRetriesExceeded`, `winhttpNameNotResolved`, `winhttpOperationCancelled`, `statusUnspecified`, `inProgress`, `pendingUserAction`, `errorSetupInProgress`, `errorUserDenied`, `internalError`, `errorIccIdNotFound`, `errorMultipleActiveEsimsNoAvailableSlot`, `unknownFutureValue`. | Windows |
+| `IsDiscoveryServer` | Boolean | Indicates whether the server is used for discovery rather than bulk download. | Windows |
+| `MaximumAttempts` | Int32 | Maximum number of profile-download attempts. | Windows |
+
+`statusUnspecified` isn't used. `unknownFutureValue` is an evolvable-enum sentinel value.
 
 > [!NOTE]
 >

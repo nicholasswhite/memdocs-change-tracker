@@ -1,20 +1,18 @@
 ---
 title: "In development for Microsoft Intune"
 description: This article describes Microsoft Intune features that are in development.
-ms.date: '2026-11-30T00:00:00Z'
+ms.date: '2026-12-16T00:00:00Z'
 ms.topic: whats-new
 ai-usage: ai-assisted
 ms.reviewer: intuner
 ms.collection: M365-identity-device-management
 author: iceorbital
 cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
 - https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
 moniker_range_name: ''
 ms.author: acabello
 ms.service: microsoft-intune
 spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
 - https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
 ms.custom: msecd-doc-authoring-1030
 ---
@@ -42,14 +40,6 @@ You can use RSS to be notified when this article is updated. For more informatio
 We're fixing how scope tags work with Endpoint Privilege Management (EPM) reports. With this change, EPM reports will respect the report viewer's assigned scope and display the details for only the users and devices that the report user is scoped to view.
 
 ## Device configuration
-
-### View eSIM profiles and deployment status for Windows devices
-
-Microsoft Intune will add Windows eSIM profile information and deployment status to the Properties Catalog. This visibility will make it easier to identify devices that require follow-up and validate profile deployment across your managed Windows estate.
-
-Applies to:
-
-- Windows
 
 ### Support for the KEYENCE OEMConfig app on Android Enterprise
 

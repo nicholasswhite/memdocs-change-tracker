@@ -1,7 +1,7 @@
 ---
 title: What's new in Microsoft Intune
 description: Find out what's new in Microsoft Intune.
-ms.date: '2026-12-09T00:00:00Z'
+ms.date: '2026-12-16T00:00:00Z'
 ms.topic: whats-new
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1032
@@ -42,6 +42,20 @@ You can also read:
 > - [Windows Autopilot: What's new](../../autopilot/whats-new.md)
 
 You can use RSS to be notified when this page is updated. For more information, see [How to use the docs](../fundamentals/use-docs.md#notifications).
+
+## Week of December 14, 2026
+
+### Device management
+
+#### Report tenant-wide eSIM profile status with Microsoft Graph (beta)
+
+You can use Microsoft Graph beta to retrieve read-only eSIM profile status across your Microsoft Intune tenant for bulk reporting and export. Profile details include identifiers, installation states, and reported download or installation errors.
+
+Use `GET /deviceManagement/deviceESimStatuses` to list device status objects. Each object contains an `eSimProfiles` collection for that device. The API doesn't create, update, or delete eSIM profiles.
+
+Applies to:
+
+- Windows
 
 ## Week of December 7, 2026
 
