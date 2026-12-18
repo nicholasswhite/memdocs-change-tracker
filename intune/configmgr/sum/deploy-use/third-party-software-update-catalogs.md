@@ -19,6 +19,8 @@ ms.reviewer:
 ms.service: configuration-manager
 spProducts:
 - https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
+ai-usage: ai-assisted
+ms.custom: msecd-doc-authoring-1032
 ---
 
 # Available third-party software update catalogs
@@ -34,6 +36,7 @@ To make it easier to find custom catalogs, we're providing a list of links as a 
 | Custom catalog provider | URL |
 | --- | --- |
 | Adobe | Multiple catalogs are available from Adobe.   <https://www.adobe.com/devnet-docs/acrobatetk/tools/DesktopDeployment/sccm.html> |
+| ASUS | <https://dlcdnccls.asus.com/data/ASUSCatalog/ASUSCatalog.cab> |
 | Centero Software Manager | <https://docs.software-manager.com/docs/csm-for-sccm> |
 | Dell | *Partner catalog* available in the **Third-Party Software Update Catalogs** node   <https://www.dell.com/support/article/sln311138/>    <https://downloads.dell.com/Catalog/DellSDPCatalogPC.cab>   https://downloads.dell.com/Catalog/DellSDPCatalog.cab |
 | Fujitsu | <https://support.ts.fujitsu.com/GFSMS/globalflash/FJSVUMCatalogForSCCM.cab> |

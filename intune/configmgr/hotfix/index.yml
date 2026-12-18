@@ -8,7 +8,7 @@ metadata:
     for new releases.
   ms.subservice: core-infra
   ms.topic: landing-page
-  ms.date: '2026-11-03T00:00:00Z'
+  ms.date: '2026-12-13T00:00:00Z'
   ms.service: configuration-manager
   author: iceorbital
   cmProducts:
@@ -50,6 +50,8 @@ landingContent:
       url: 2603/39169655.md
     - text: KB 40345593 Bulk registration token verification fails after 2603 update rollup
       url: 2603/40345593.md
+    - text: KB 40430090 Security update for Configuration Manager 2603 and 2509
+      url: 2603/40430090.md
 - title: Configuration Manager 2509
   linkLists:
   - linkListType: overview
@@ -68,6 +70,8 @@ landingContent:
       url: 2603/38982839.md
     - text: KB 39398030 Security update for scripts, SMS Provider, MPE, and DDR
       url: 2603/39398030.md
+    - text: KB 40430090 Security update for Configuration Manager 2603 and 2509
+      url: 2603/40430090.md
 - title: Configuration Manager 2503
   linkLists:
   - linkListType: overview
