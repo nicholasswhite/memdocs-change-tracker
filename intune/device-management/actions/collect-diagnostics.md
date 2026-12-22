@@ -1,12 +1,13 @@
 ---
 title: "Device action: collect diagnostics"
 description: Learn how to collect diagnostics with Microsoft Intune.
-ms.date: "2025-10-27T00:00:00Z"
+ms.date: '2026-12-21T00:00:00Z'
 ms.topic: how-to
 ms.reviewer: jlynn
 zone_pivot_groups: d4b2a9c3-d659-4922-8403-9b50d065fc07
 author: iceorbital
 cmProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
 - https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
 moniker_range_name: ''
 ms.author: acabello
@@ -14,7 +15,10 @@ ms.collection: M365-identity-device-management
 ms.service: microsoft-intune
 ms.subservice: remote-actions
 spProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
 - https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
+ai-usage: ai-assisted
+ms.custom: msecd-doc-authoring-1033
 ---
 
 # Device action: collect diagnostics
@@ -46,7 +50,9 @@ The *collect diagnostics* action lets you collect and download managed device di
 
 ![](../../media/icons/16/network-connectivity.svg) **Network and connectivity requirements**
 
-> For diagnostics to be able to upload successfully from the client, make sure that the URL for your region isn't blocked on the network. Refer to endpoint.microsoft.com, Tenant Administration | Tenant Status, to identify the geo and data center for your tenant:
+> Devices must be able to access the endpoints listed in [Network endpoints for Microsoft Intune](../../fundamentals/endpoints.md).
+>
+> Diagnostics uploads also require access to the URLs for your tenant's region. To find your tenant's geographic location and data center, open the [Microsoft Intune admin center](https://go.microsoft.com/fwlink/?linkid=2109431) and select **Tenant administration** &gt; **Tenant status**. Allow access to the URLs listed for that region:
 >
 > - Americas:
 >

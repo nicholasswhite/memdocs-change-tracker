@@ -8,11 +8,13 @@ ms.reviewer: intuner
 ms.collection: M365-identity-device-management
 author: iceorbital
 cmProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
 - https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
 moniker_range_name: ''
 ms.author: acabello
 ms.service: microsoft-intune
 spProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
 - https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
 ms.custom: msecd-doc-authoring-1030
 ---
@@ -65,16 +67,6 @@ For more information, see:
 Applies to:
 
 - macOS 15 and later
-
-## Device enrollment
-
-### Just-in-time registration automatically enabled for eligible iOS/iPadOS tenants
-
-Microsoft Intune will automatically enable just-in-time (JIT) registration for eligible iOS/iPadOS tenants with the 2611 release. This change will apply to tenants with Microsoft Authenticator deployed as a required app and an existing device single sign-on (SSO) extension policy that doesn't already include the required JIT registration configuration. Intune will add the required configuration to the existing policy, so no administrator action will be needed. Users will be able to complete device registration from a supported work or school app without an additional Company Portal sign-in.
-
-Applies to:
-
-- iOS/iPadOS
 
 ## Device management
 
