@@ -1,7 +1,8 @@
 ---
 title: "Microsoft Tunnel for Microsoft Intune"
-description: Learn about the Microsoft Tunnel Gateway, a VPN server for Intune that runs on Linux. With Microsoft Tunnel, cloud-based devices you manage with Intune can reach your on-premises infrastructure.
-ms.date: "2026-05-26T00:00:00Z"
+description: Explore Microsoft Tunnel for Microsoft Intune, a Linux-hosted VPN gateway that connects iOS/iPadOS and Android
+  Enterprise devices to on-premises resources.
+ms.date: '2026-12-18T00:00:00Z'
 ms.topic: article
 ai-usage: ai-assisted
 author: OluchiC
@@ -21,6 +22,7 @@ spProducts:
 - https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
 - https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
 - https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
+ms.custom: msecd-doc-authoring-1033
 ---
 
 # Microsoft Tunnel for Microsoft Intune
@@ -39,7 +41,7 @@ After you deploy Microsoft Tunnel, you can choose to add [Microsoft Tunnel for M
 
 > [!TIP]
 >
-> Download the Microsoft Tunnel Deployment Guide v3 from the [*Microsoft Download Center*](https://www.microsoft.com/download/details.aspx?id=102274).
+> For a complete deployment walkthrough, follow the [Microsoft Tunnel Gateway deployment guide](index.yml).
 
 ## Overview of Microsoft Tunnel
 
@@ -61,7 +63,7 @@ Microsoft Tunnel Gateway installs onto a container that runs on a Linux server. 
 
   When a device is identified as rooted, the client immediately marks the device's risk category as *High*, drops active Tunnel connections, and continues to block access until the device is determined to be compliant. The device user receives a notification about this status from the Defender client.
 
-  This capability doesn't replace the use of Intune compliance policies for Android to manage the settings for *Rooted devices*, *Play Integrity Verdict*, and *Require the device to be at or under the Device Threat Level*. Use of Intune compliance policies to manage keys settings for Android supports the Microsoft Zero Trust security model for Android Enterprise [personally owned](../security-configurations/android-personally-owned.md#personally-owned-work-profile-enhanced-security-level-2) and [fully managed](../security-configurations/android-fully-managed.md#fully-managed-basic-security-level-1) devices.
+  This capability doesn't replace the use of Intune compliance policies for Android to manage the settings for **Rooted devices**, **Play Integrity Verdict**, and **Require the device to be at or under the Device Threat Level**. Use of Intune compliance policies to manage keys settings for Android supports the Microsoft Zero Trust security model for Android Enterprise [personally owned](../security-configurations/android-personally-owned.md#personally-owned-work-profile-enhanced-security-level-2) and [fully managed](../security-configurations/android-fully-managed.md#fully-managed-basic-security-level-1) devices.
 
 ### Setup Overview
 
@@ -84,11 +86,11 @@ To direct devices to use the tunnel, you create and deploy a VPN policy for Micr
 
 Server configurations include:
 
-- IP address range – The IP addresses that are assigned to devices that connect to a Microsoft Tunnel.
-- DNS servers – The DNS server devices should use when they connect to the server.
-- DNS suffix search.
-- Split tunneling rules – Up to 500 rules shared across include and exclude routes. For example, if you create 300 include rules, you can then have up to 200 exclude rules.
-- Port – The port that Microsoft Tunnel Gateway listens on.
+- **IP address range** – The IP addresses that are assigned to devices that connect to a Microsoft Tunnel.
+- **DNS servers** – The DNS server devices should use when they connect to the server.
+- **DNS suffix search**.
+- **Split tunneling rules** – Up to 500 rules shared across include and exclude routes. For example, if you create 300 include rules, you can then have up to 200 exclude rules.
+- **Port** – The port that Microsoft Tunnel Gateway listens on.
 
 Site configuration includes:
 
@@ -135,7 +137,7 @@ The Microsoft Tunnel Gateway runs in containers that run on Linux servers.
 > [!NOTE]
 >
 > - Tunnel gateway maintains two channels with the client. A control channel is established over TCP, and TLS. This also serves as a backup data channel. It then looks to establish a UDP channel using DTLS (Datagram TLS, an implementation of TLS over UDP) that serves as the main data channel. If the UDP channel fails to establish or is temporarily unavailable, the backup channel over TCP/TLS is used. By default port 443 is used for both TCP and UDP, but this can be customized via the Intune Server Configuration - [*Server port* setting](install.md#create-a-server-configuration). If changing the default port (443) ensure your inbound firewall rules are adjusted to the custom port.
-> - The assigned client IP addresses (the *IP address range* setting in a [Server configuration](install.md#to-create-a-server-configuration) for Tunnel) are not visible to other devices on the network. Microsoft Tunnel Gateway uses port address translation (PAT). PAT is a type of network address translation (NAT) where multiple private IP addresses from the Server configuration are mapped into a single IP (many-to-one) by using ports. Client traffic will have the source IP address of the Linux server host.
+> - The assigned client IP addresses (the **IP address range** setting in a [Server configuration](install.md#to-create-a-server-configuration) for Tunnel) are not visible to other devices on the network. Microsoft Tunnel Gateway uses port address translation (PAT). PAT is a type of network address translation (NAT) where multiple private IP addresses from the Server configuration are mapped into a single IP (many-to-one) by using ports. Client traffic will have the source IP address of the Linux server host.
 
 **Break and inspect**:
 

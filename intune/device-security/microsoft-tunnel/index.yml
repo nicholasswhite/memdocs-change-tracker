@@ -1,0 +1,239 @@
+### YamlMime:Landing
+title: Microsoft Tunnel deployment documentation
+metadata:
+  title: Microsoft Tunnel deployment documentation
+  description: Plan, deploy, and manage Microsoft Tunnel Gateway with tutorials for architecture, certificates, clients, troubleshooting,
+    and monitoring.
+  ms.date: '2026-12-16T00:00:00Z'
+  ai-usage: ai-generated
+  author: CharlotteChristenson-MSFT
+  cmProducts:
+  - https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
+  - https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
+  - https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
+  moniker_range_name: ''
+  ms.author: cchristenson
+  ms.custom: msecd-doc-authoring-1033
+  ms.reviewer: ochukwunyere
+  ms.service: microsoft-intune
+  ms.subservice: protect
+  ms.topic: landing-page
+  spProducts:
+  - https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
+  - https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
+  - https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
+summary: Plan, deploy, and manage Microsoft Tunnel Gateway. Follow deployment tutorials or find guidance for certificates,
+  clients, troubleshooting, and monitoring.
+landingContent:
+- title: Plan architecture and proxies
+  linkLists:
+  - linkListType: tutorial
+    links:
+    - text: 'Tutorial: Plan Microsoft Tunnel architecture and proxies'
+      url: tutorial-deployment-01-architecture-proxies.md
+    - text: Overview
+      url: tutorial-deployment-01-architecture-proxies.md#source-overview
+    - text: Online documentation references
+      url: tutorial-deployment-01-architecture-proxies.md#source-online-documentation-references
+    - text: Architecture
+      url: tutorial-deployment-01-architecture-proxies.md#source-architecture
+    - text: Tunnel components
+      url: tutorial-deployment-01-architecture-proxies.md#source-tunnel-components
+    - text: Tunnel actions
+      url: tutorial-deployment-01-architecture-proxies.md#source-tunnel-actions
+    - text: Additional authentication and authorization details
+      url: tutorial-deployment-01-architecture-proxies.md#source-additional-authentication-and-authorization-details
+    - text: Proxy notes
+      url: tutorial-deployment-01-architecture-proxies.md#source-proxy-notes
+- title: Plan servers and certificates
+  linkLists:
+  - linkListType: tutorial
+    links:
+    - text: 'Tutorial: Plan Microsoft Tunnel servers and certificates'
+      url: tutorial-deployment-02-planning-certificates.md
+    - text: Planning
+      url: tutorial-deployment-02-planning-certificates.md#source-planning
+    - text: Linux distributions
+      url: tutorial-deployment-02-planning-certificates.md#source-linux-distributions
+    - text: RHEL and Ubuntu life cycle reference
+      url: tutorial-deployment-02-planning-certificates.md#source-rhel-and-ubuntu-life-cycle-reference
+    - text: PKI certificates
+      url: tutorial-deployment-02-planning-certificates.md#source-pki-certificates
+    - text: TLS certificate template configuration and issuance by an on-premises enterprise Microsoft CA
+      url: tutorial-deployment-02-planning-certificates.md#source-page13
+    - text: TLS certificate guidance for MTG servers behind a load balancer
+      url: tutorial-deployment-02-planning-certificates.md#source-tls-certificate-guidance-for-mtg-servers-behind-a-load-balancer
+- title: Deploy single-server and highly available sites
+  linkLists:
+  - linkListType: tutorial
+    links:
+    - text: 'Tutorial: Plan a highly available Microsoft Tunnel deployment'
+      url: tutorial-deployment-03-high-availability.md
+    - text: 'Tutorial: Deploy a single Microsoft Tunnel server'
+      url: tutorial-deployment-04-single-server.md
+    - text: High availability
+      url: tutorial-deployment-03-high-availability.md#source-high-availability
+    - text: Supported Azure technologies for MTG load balancing configuration
+      url: tutorial-deployment-03-high-availability.md#source-supported-azure-technologies-for-mtg-load-balancing-configuration
+    - text: General load balancing recommendations for on-premises scenarios
+      url: tutorial-deployment-03-high-availability.md#source-general-load-balancing-recommendations-for-on-premises-scenarios.
+    - text: General recommendations for network devices on-premises scenarios
+      url: tutorial-deployment-03-high-availability.md#source-general-recommendations-for-network-devices-on-premises-scenarios.
+    - text: ExpressRoute
+      url: tutorial-deployment-03-high-availability.md#source-express-route
+    - text: Tunnel client profile
+      url: tutorial-deployment-03-high-availability.md#source-tunnel-client-profile
+    - text: Installation overview
+      url: tutorial-deployment-03-high-availability.md#source-installation-overview
+    - text: Simple deployment outline
+      url: tutorial-deployment-03-high-availability.md#source-simple-deployment-outline
+  - linkListType: tutorial
+    links:
+    - text: Advanced deployment outline - using Azure Network Load Balancer
+      url: tutorial-deployment-03-high-availability.md#source-advanced-deployment-outline-using-azure-network-load-balancer
+    - text: Simple deployment
+      url: tutorial-deployment-04-single-server.md#source-simple-deployment
+    - text: Architecture
+      url: tutorial-deployment-04-single-server.md#source-architecture-1
+    - text: Create a DNS record for the MS tunnel gateway server
+      url: tutorial-deployment-04-single-server.md#source-create-a-dns-record-for-the-ms-tunnel-gateway-server
+    - text: Configure the firewall to allow external traffic to reach the MTG server
+      url: tutorial-deployment-04-single-server.md#source-configure-the-firewall-to-allow-external-traffic-to-reach-the-mtg-server
+    - text: Create the TLS certificate for the MTG server
+      url: tutorial-deployment-04-single-server.md#source-create-the-tls-certificate-for-the-mtg-server
+    - text: Configure MTG service in Microsoft Intune admin center
+      url: tutorial-deployment-04-single-server.md#source-configure-mtg-service-in-microsoft-intune-admin-center
+    - text: 'Provision a Linux server to host Microsoft Tunnel: Create a RHEL 9.4 with podman'
+      url: tutorial-deployment-04-single-server.md#source-provision-a-linux-server-to-host-microsoft-tunnel-create-a-rhel-9.4-with-podman
+    - text: Install Microsoft Tunnel Gateway on RHEL 9.4 VM
+      url: tutorial-deployment-04-single-server.md#source-install-microsoft-tunnel-gateway-on-rhel-9.4-vm
+- title: Connect mobile clients
+  linkLists:
+  - linkListType: tutorial
+    links:
+    - text: 'Tutorial: Connect Android and iOS apps to Microsoft Tunnel'
+      url: tutorial-deployment-05-simple-clients.md
+    - text: 'Tutorial: Configure Microsoft Tunnel client scenarios'
+      url: tutorial-deployment-11-client-scenarios.md
+    - text: Configure the client side for MDM tunnel scenario
+      url: tutorial-deployment-05-simple-clients.md#source-configure-the-client-side-for-mdm-tunnel-scenario
+    - text: End-user experience when connecting on Tunnel for MDM scenario - Android
+      url: tutorial-deployment-05-simple-clients.md#source-end-user-experience-when-connecting-on-tunnel-for-mdm-scenario-android
+    - text: Configure the client side for MAM tunnel scenario - iOS
+      url: tutorial-deployment-05-simple-clients.md#source-configure-the-client-side-for-mam-tunnel-scenario---ios
+    - text: End-user experience when connecting on Tunnel for MAM scenario - iOS
+      url: tutorial-deployment-05-simple-clients.md#source-end-user-experience-when-connecting-on-tunnel-for-mam-scenario-ios
+    - text: Configuring client devices
+      url: tutorial-deployment-11-client-scenarios.md#source-configuring-client-devices
+    - text: Specific scenarios and key configuration insights
+      url: tutorial-deployment-11-client-scenarios.md#source-specific-scenarios-and-key-configuration-insights
+    - text: Microsoft Tunnel for MAM
+      url: tutorial-deployment-11-client-scenarios.md#source-microsoft-tunnel-for-mam
+- title: Configure Azure networking and load balancing
+  linkLists:
+  - linkListType: tutorial
+    links:
+    - text: 'Tutorial: Create Microsoft Tunnel servers and networks in Azure'
+      url: tutorial-deployment-06-azure-network.md
+    - text: 'Tutorial: Configure Azure Load Balancer for Microsoft Tunnel'
+      url: tutorial-deployment-07-azure-load-balancer.md
+    - text: Advanced deployment
+      url: tutorial-deployment-06-azure-network.md#source-advanced-deployment
+    - text: Architecture
+      url: tutorial-deployment-06-azure-network.md#source-architecture-2
+    - text: Resource group
+      url: tutorial-deployment-06-azure-network.md#source-resource-group
+    - text: Virtual network
+      url: tutorial-deployment-06-azure-network.md#source-virtual-network
+    - text: Provision Linux RHEL 9.4 VMs
+      url: tutorial-deployment-06-azure-network.md#source-provision-linux-rhel-9.4-vms
+    - text: Provision a second NIC
+      url: tutorial-deployment-06-azure-network.md#source-provision-a-second-nic
+    - text: Add inbound security rule
+      url: tutorial-deployment-06-azure-network.md#source-add-inbound-security-rule
+    - text: Provision a load balancer in Microsoft Azure
+      url: tutorial-deployment-07-azure-load-balancer.md#source-provision-a-load-balancer-in-microsoft-azure
+  - linkListType: tutorial
+    links:
+    - text: Create a TLS certificate for MTG server
+      url: tutorial-deployment-07-azure-load-balancer.md#source-create-a-tls-certificate-for-mtg-server
+    - text: Configure MTG service in Microsoft Intune admin center
+      url: tutorial-deployment-07-azure-load-balancer.md#source-configure-mtg-service-in-microsoft-intune-admin-center-1
+- title: Install highly available gateways
+  linkLists:
+  - linkListType: tutorial
+    links:
+    - text: 'Tutorial: Install highly available Microsoft Tunnel gateways'
+      url: tutorial-deployment-08-advanced-gateway.md
+    - text: Connecting to the Linux VM over SSH
+      url: tutorial-deployment-08-advanced-gateway.md#source-connecting-to-the-linux-vm-over-ssh
+    - text: Configure network settings for the VMs
+      url: tutorial-deployment-08-advanced-gateway.md#source-configure-network-settings-for-the-vms
+    - text: Install Podman
+      url: tutorial-deployment-08-advanced-gateway.md#source-install-podman
+    - text: Copy TLS certificate for MTG
+      url: tutorial-deployment-08-advanced-gateway.md#source-copy-tls-certificate-for-mtg
+    - text: Install MTG container on Azure VMs
+      url: tutorial-deployment-08-advanced-gateway.md#source-install-mtg-container-on-azure-vms
+    - text: Use Conditional Access with MTG
+      url: tutorial-deployment-08-advanced-gateway.md#source-use-conditional-access-with-mtg
+    - text: Configure the client side for MDM Tunnel scenario
+      url: tutorial-deployment-08-advanced-gateway.md#source-configure-the-client-side-for-mdm-tunnel-scenario-1
+    - text: End-user experience when connecting on Tunnel for MDM scenarios - Android
+      url: tutorial-deployment-08-advanced-gateway.md#source-end-user-experience-when-connecting-on-tunnel-for-mdm-scenarios-android
+- title: Configure advanced server settings
+  linkLists:
+  - linkListType: tutorial
+    links:
+    - text: 'Tutorial: Configure rootless Microsoft Tunnel and IP bans'
+      url: tutorial-deployment-09-rootless-ip-ban.md
+    - text: 'Tutorial: Configure Microsoft Tunnel settings and silent installation'
+      url: tutorial-deployment-10-advanced-silent-install.md
+    - text: Install MTG server in rootless mode
+      url: tutorial-deployment-09-rootless-ip-ban.md#source-install-mtg-server-in-rootless-mode
+    - text: IP-Ban system
+      url: tutorial-deployment-09-rootless-ip-ban.md#source-ip-ban-system
+    - text: Deploy custom server configuration settings
+      url: tutorial-deployment-10-advanced-silent-install.md#source-deploy-custom-server-configuration-settings
+    - text: Silent reinstallation of MTG
+      url: tutorial-deployment-10-advanced-silent-install.md#source-silent-reinstallation-of-mtg
+    - text: Silent installation of MTG
+      url: tutorial-deployment-10-advanced-silent-install.md#source-silent-installation-of-mtg
+- title: Troubleshoot connections
+  linkLists:
+  - linkListType: tutorial
+    links:
+    - text: 'Tutorial: Troubleshoot Microsoft Tunnel connections'
+      url: tutorial-deployment-12-troubleshoot.md
+    - text: Troubleshooting - networking, client app logs and more
+      url: tutorial-deployment-12-troubleshoot.md#source-troubleshooting-networking-client-app-logs-and-more
+    - text: General Linux server host scenarios
+      url: tutorial-deployment-12-troubleshoot.md#source-general-linux-server-host-scenarios
+    - text: Client-side logs
+      url: tutorial-deployment-12-troubleshoot.md#source-client-side-logs
+    - text: Collect crash reports for iOS MAM Tunnel
+      url: tutorial-deployment-12-troubleshoot.md#source-collect-crash-reports-for-ios-mam-tunnel
+- title: Monitor gateway health
+  linkLists:
+  - linkListType: tutorial
+    links:
+    - text: 'Tutorial: Monitor Microsoft Tunnel health with Power Automate'
+      url: tutorial-deployment-13-health-alerts.md
+    - text: Operations
+      url: tutorial-deployment-13-health-alerts.md#source-operations
+    - text: Monitoring
+      url: tutorial-deployment-13-health-alerts.md#source-monitoring
+    - text: Monitor Microsoft Tunnel Gateway servers health with Power Automate
+      url: tutorial-deployment-13-health-alerts.md#source-monitor-microsoft-tunnel-gateway-servers-health-with-power-automate
+- title: Collect and analyze logs
+  linkLists:
+  - linkListType: tutorial
+    links:
+    - text: 'Tutorial: Collect and interpret Microsoft Tunnel logs'
+      url: tutorial-deployment-14-logging.md
+    - text: 'Tutorial: Collect Microsoft Tunnel logs with Azure Monitor'
+      url: tutorial-deployment-15-azure-monitor.md
+    - text: Logging
+      url: tutorial-deployment-14-logging.md#source-logging
+    - text: Using Azure Monitor
+      url: tutorial-deployment-15-azure-monitor.md#source-using-azure-monitor
